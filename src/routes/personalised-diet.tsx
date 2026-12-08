@@ -81,12 +81,15 @@ function PersonalisedDietPage() {
             Specialised Program · Precision Nutrition Architecture
           </span>
           <h1>
-            PERSONALISED DIET.<br />
-            METABOLIC STRATEGY.<br />
+            PERSONALISED DIET.
+            <br />
+            METABOLIC STRATEGY.
+            <br />
             <em>Bespoke for life.</em>
           </h1>
           <p className="page-hero-desc">
-            A considered, scientifically calibrated nutrition roadmap built strictly around your individual physiology, schedule, culinary tastes, and long-term physique ambitions.
+            A considered, scientifically calibrated nutrition roadmap built strictly around your
+            individual physiology, schedule, culinary tastes, and long-term physique ambitions.
           </p>
           <div className="page-hero-actions">
             <Button asChild variant="hero">
@@ -95,9 +98,7 @@ function PersonalisedDietPage() {
               </Link>
             </Button>
             <Button asChild variant="heroOutline">
-              <Link to="/approach">
-                Explore our approach
-              </Link>
+              <Link to="/approach">Explore our approach</Link>
             </Button>
           </div>
         </div>
@@ -112,12 +113,20 @@ function PersonalisedDietPage() {
               <span>The Tailored Reality</span>
             </div>
             <div className="prose-editorial">
-              <h2>NOT JUST A DIET.<br /><em>A strategy built around you.</em></h2>
+              <h2>
+                NOT JUST A DIET.
+                <br />
+                <em>A strategy built around you.</em>
+              </h2>
               <p>
-                Every human metabolism, daily routine, and digestive system is completely distinct. When you force a generic diet into a complex life, failure is inevitable.
+                Every human metabolism, daily routine, and digestive system is completely distinct.
+                When you force a generic diet into a complex life, failure is inevitable.
               </p>
               <p>
-                At {brand.name}, our personalized diet planning begins by understanding your lifestyle. Whether you are managing demanding 60-hour workweeks, family dinners, or frequent business travel, we design an exact, flexible framework that delivers repeatable results.
+                At {brand.name}, our personalized diet planning begins by understanding your
+                lifestyle. Whether you are managing demanding 60-hour workweeks, family dinners, or
+                frequent business travel, we design an exact, flexible framework that delivers
+                repeatable results.
               </p>
               <div className="mt-8 space-y-3">
                 <div className="flex items-center gap-3 text-xs font-semibold text-charcoal">
@@ -130,7 +139,9 @@ function PersonalisedDietPage() {
                 </div>
                 <div className="flex items-center gap-3 text-xs font-semibold text-charcoal">
                   <CheckCircle2 className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Weekly biofeedback reviews ensuring steady, sustainable body recomposition</span>
+                  <span>
+                    Weekly biofeedback reviews ensuring steady, sustainable body recomposition
+                  </span>
                 </div>
               </div>
             </div>
@@ -144,7 +155,9 @@ function PersonalisedDietPage() {
               height={1024}
               loading="lazy"
             />
-            <span className="image-caption">Bespoke nutrition protocols crafted for the individual.</span>
+            <span className="image-caption">
+              Bespoke nutrition protocols crafted for the individual.
+            </span>
             <span className="image-number">WPW — DIET</span>
           </div>
         </div>
@@ -167,9 +180,7 @@ function PersonalisedDietPage() {
                 <h3 className="text-xl md:text-2xl font-display font-medium text-charcoal mb-3">
                   {pillar.title}
                 </h3>
-                <p className="text-xs text-muted-foreground leading-relaxed">
-                  {pillar.desc}
-                </p>
+                <p className="text-xs text-muted-foreground leading-relaxed">{pillar.desc}</p>
               </div>
             </div>
           ))}
@@ -226,7 +237,8 @@ function PersonalisedDietPage() {
             Take the first step toward lasting nutritional clarity.
           </h2>
           <p className="text-sm text-paper-soft leading-relaxed max-w-xl mx-auto">
-            Book an initial consultation to discover how a tailored nutrition strategy can transform your energy, physique, and daily productivity.
+            Book an initial consultation to discover how a tailored nutrition strategy can transform
+            your energy, physique, and daily productivity.
           </p>
           <div className="pt-4">
             <Button asChild variant="hero">

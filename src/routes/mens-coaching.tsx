@@ -143,12 +143,16 @@ function MensCoachingPage() {
             Specialised Program · Men's Health & Physique
           </span>
           <h1>
-            MEN'S COACHING.<br />
-            LEAN HYPERTROPHY.<br />
+            MEN'S COACHING.
+            <br />
+            LEAN HYPERTROPHY.
+            <br />
             <em>Unstoppable strength.</em>
           </h1>
           <p className="page-hero-desc">
-            A scientifically governed coaching blueprint engineered for men who demand dense muscular hypertrophy, single-digit leanness, hormonal vitality, and supreme athletic performance.
+            A scientifically governed coaching blueprint engineered for men who demand dense
+            muscular hypertrophy, single-digit leanness, hormonal vitality, and supreme athletic
+            performance.
           </p>
           <div className="page-hero-actions">
             <Button asChild variant="hero">
@@ -157,9 +161,7 @@ function MensCoachingPage() {
               </Link>
             </Button>
             <Button asChild variant="heroOutline">
-              <Link to="/approach">
-                Explore our 4-stage process
-              </Link>
+              <Link to="/approach">Explore our 4-stage process</Link>
             </Button>
           </div>
         </div>
@@ -169,20 +171,36 @@ function MensCoachingPage() {
       <div className="bg-charcoal text-paper border-b border-rule-light py-6 px-6">
         <div className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           <div>
-            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">+4 — 7 kg</span>
-            <span className="text-[11px] text-paper-muted uppercase tracking-wider">Average Lean Muscle Accretion</span>
+            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">
+              +4 — 7 kg
+            </span>
+            <span className="text-[11px] text-paper-muted uppercase tracking-wider">
+              Average Lean Muscle Accretion
+            </span>
           </div>
           <div>
-            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">Sub-10%</span>
-            <span className="text-[11px] text-paper-muted uppercase tracking-wider">Target Conditioning Benchmark</span>
+            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">
+              Sub-10%
+            </span>
+            <span className="text-[11px] text-paper-muted uppercase tracking-wider">
+              Target Conditioning Benchmark
+            </span>
           </div>
           <div>
-            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">Weekly</span>
-            <span className="text-[11px] text-paper-muted uppercase tracking-wider">Director Video & Biofeedback Audits</span>
+            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">
+              Weekly
+            </span>
+            <span className="text-[11px] text-paper-muted uppercase tracking-wider">
+              Director Video & Biofeedback Audits
+            </span>
           </div>
           <div>
-            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">100%</span>
-            <span className="text-[11px] text-paper-muted uppercase tracking-wider">Bio-Individual Customization</span>
+            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">
+              100%
+            </span>
+            <span className="text-[11px] text-paper-muted uppercase tracking-wider">
+              Bio-Individual Customization
+            </span>
           </div>
         </div>
       </div>
@@ -196,12 +214,22 @@ function MensCoachingPage() {
               <span>The Biological Methodology</span>
             </div>
             <div className="prose-editorial">
-              <h2>ACCELERATED GROWTH<br /><em>without excessive fat gain.</em></h2>
+              <h2>
+                ACCELERATED GROWTH
+                <br />
+                <em>without excessive fat gain.</em>
+              </h2>
               <p>
-                The outdated fitness convention of "dirty bulking"—consuming massive caloric surpluses without regard for food quality or insulin sensitivity—consistently results in sluggish metabolism, systemic inflammation, elevated blood pressure, and fat gain that takes months to diet off.
+                The outdated fitness convention of "dirty bulking"—consuming massive caloric
+                surpluses without regard for food quality or insulin sensitivity—consistently
+                results in sluggish metabolism, systemic inflammation, elevated blood pressure, and
+                fat gain that takes months to diet off.
               </p>
               <p>
-                At {brand.name}, our men's coaching takes advantage of the molecular science of Muscle Protein Synthesis (MPS). By hitting the critical 3-gram leucine threshold across 4-5 strategically timed daily feedings, we maintain a state of continuous anabolic signaling while keeping caloric surplus tightly controlled.
+                At {brand.name}, our men's coaching takes advantage of the molecular science of
+                Muscle Protein Synthesis (MPS). By hitting the critical 3-gram leucine threshold
+                across 4-5 strategically timed daily feedings, we maintain a state of continuous
+                anabolic signaling while keeping caloric surplus tightly controlled.
               </p>
               <div className="mt-8 space-y-3">
                 <div className="flex items-center gap-3 text-xs font-semibold text-charcoal">
@@ -245,7 +273,8 @@ function MensCoachingPage() {
             The 24-Week Male Physique Architecture
           </h2>
           <p className="text-xs text-muted-foreground mt-3 leading-relaxed">
-            Real physical transformation requires methodical periodization. We divide your coaching journey into four deliberate, progressive phases.
+            Real physical transformation requires methodical periodization. We divide your coaching
+            journey into four deliberate, progressive phases.
           </p>
         </div>
 
@@ -254,7 +283,9 @@ function MensCoachingPage() {
             <div key={idx} className="page-card !p-8 flex flex-col justify-between">
               <div>
                 <div className="flex items-center justify-between pb-3 border-b border-border mb-4">
-                  <span className="text-xs font-bold text-primary tracking-widest">{phase.phase}</span>
+                  <span className="text-xs font-bold text-primary tracking-widest">
+                    {phase.phase}
+                  </span>
                   <span className="text-[11px] font-semibold text-olive-deep bg-background px-2.5 py-0.5 rounded border border-border">
                     {phase.timeline}
                   </span>
@@ -262,9 +293,7 @@ function MensCoachingPage() {
                 <h3 className="text-xl md:text-2xl font-display font-medium text-charcoal mb-3">
                   {phase.title}
                 </h3>
-                <p className="text-xs text-muted-foreground leading-relaxed mb-6">
-                  {phase.desc}
-                </p>
+                <p className="text-xs text-muted-foreground leading-relaxed mb-6">{phase.desc}</p>
               </div>
 
               <div className="pt-4 border-t border-border space-y-2">
@@ -294,7 +323,9 @@ function MensCoachingPage() {
             We don't guess. <em>We measure.</em>
           </h2>
           <p className="text-xs text-paper-soft mt-3 leading-relaxed">
-            Optimal muscle building and athletic vitality are inextricably linked with hormonal and metabolic health. We review bloodwork indicators to ensure your body is primed for performance.
+            Optimal muscle building and athletic vitality are inextricably linked with hormonal and
+            metabolic health. We review bloodwork indicators to ensure your body is primed for
+            performance.
           </p>
         </div>
 
@@ -323,7 +354,8 @@ function MensCoachingPage() {
             </div>
             <h4 className="text-xl font-display font-medium text-charcoal">Weekly 1-on-1 Audits</h4>
             <p className="text-xs text-muted-foreground leading-relaxed">
-              Every Sunday, your assigned director reviews your weight graphs, caliper body composition, training logs, and weekly check-in photos to prescribe exact adjustments.
+              Every Sunday, your assigned director reviews your weight graphs, caliper body
+              composition, training logs, and weekly check-in photos to prescribe exact adjustments.
             </p>
           </div>
 
@@ -331,9 +363,13 @@ function MensCoachingPage() {
             <div className="w-10 h-10 rounded bg-primary/10 text-primary flex items-center justify-center">
               <Zap className="w-5 h-5" />
             </div>
-            <h4 className="text-xl font-display font-medium text-charcoal">Real-Time Concierge Access</h4>
+            <h4 className="text-xl font-display font-medium text-charcoal">
+              Real-Time Concierge Access
+            </h4>
             <p className="text-xs text-muted-foreground leading-relaxed">
-              Direct private messaging via WhatsApp. Have a question about a restaurant menu, need a training form critique, or facing unexpected schedule disruptions? We reply within hours.
+              Direct private messaging via WhatsApp. Have a question about a restaurant menu, need a
+              training form critique, or facing unexpected schedule disruptions? We reply within
+              hours.
             </p>
           </div>
 
@@ -341,9 +377,12 @@ function MensCoachingPage() {
             <div className="w-10 h-10 rounded bg-primary/10 text-primary flex items-center justify-center">
               <ShieldCheck className="w-5 h-5" />
             </div>
-            <h4 className="text-xl font-display font-medium text-charcoal">Travel & Dining Protocols</h4>
+            <h4 className="text-xl font-display font-medium text-charcoal">
+              Travel & Dining Protocols
+            </h4>
             <p className="text-xs text-muted-foreground leading-relaxed">
-              Pre-built nutritional blueprints for business dining, steakhouse menus, airport travel, and vacations so you maintain momentum without missing out on life.
+              Pre-built nutritional blueprints for business dining, steakhouse menus, airport
+              travel, and vacations so you maintain momentum without missing out on life.
             </p>
           </div>
         </div>
@@ -401,7 +440,8 @@ function MensCoachingPage() {
             Build your strongest, leanest physique yet.
           </h2>
           <p className="text-sm text-paper-soft leading-relaxed max-w-xl mx-auto">
-            Our 1-on-1 men's coaching rosters are strictly capped at 25 clients per director to ensure uncompromising attention to detail and daily responsiveness.
+            Our 1-on-1 men's coaching rosters are strictly capped at 25 clients per director to
+            ensure uncompromising attention to detail and daily responsiveness.
           </p>
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button asChild variant="hero">
@@ -410,9 +450,7 @@ function MensCoachingPage() {
               </Link>
             </Button>
             <Button asChild variant="heroOutline">
-              <Link to="/stories">
-                Read client case studies
-              </Link>
+              <Link to="/stories">Read client case studies</Link>
             </Button>
           </div>
         </div>

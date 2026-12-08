@@ -80,12 +80,16 @@ function SportsNutritionPage() {
             Specialised Program · Elite Athletic Performance
           </span>
           <h1>
-            SPORTS NUTRITION.<br />
-            MAXIMUM OUTPUT.<br />
+            SPORTS NUTRITION.
+            <br />
+            MAXIMUM OUTPUT.
+            <br />
             <em>Rapid recovery.</em>
           </h1>
           <p className="page-hero-desc">
-            Advanced nutritional architecture engineered for competitive athletes who demand peak power output, sustained endurance, and accelerated recovery between high-intensity training sessions.
+            Advanced nutritional architecture engineered for competitive athletes who demand peak
+            power output, sustained endurance, and accelerated recovery between high-intensity
+            training sessions.
           </p>
           <div className="page-hero-actions">
             <Button asChild variant="hero">
@@ -94,9 +98,7 @@ function SportsNutritionPage() {
               </Link>
             </Button>
             <Button asChild variant="heroOutline">
-              <Link to="/approach">
-                View our methodology
-              </Link>
+              <Link to="/approach">View our methodology</Link>
             </Button>
           </div>
         </div>
@@ -111,12 +113,21 @@ function SportsNutritionPage() {
               <span>The Athletic Edge</span>
             </div>
             <div className="prose-editorial">
-              <h2>FUELING THE VEHICLE<br /><em>for extreme performance.</em></h2>
+              <h2>
+                FUELING THE VEHICLE
+                <br />
+                <em>for extreme performance.</em>
+              </h2>
               <p>
-                Elite athletic performance is governed by substrate availability. When training volume is high, training on under-fueled glycogen stores leads to elevated cortisol, depressed immune function, joint inflammation, and early performance breakdown.
+                Elite athletic performance is governed by substrate availability. When training
+                volume is high, training on under-fueled glycogen stores leads to elevated cortisol,
+                depressed immune function, joint inflammation, and early performance breakdown.
               </p>
               <p>
-                At {brand.name}, our sports nutrition protocols are tuned to the precise bio-energetics of your sport. We balance intra-workout rapid-absorbing carbohydrates, essential amino acids, and tailored electrolyte solutions to sustain high power output from the first minute to the last.
+                At {brand.name}, our sports nutrition protocols are tuned to the precise
+                bio-energetics of your sport. We balance intra-workout rapid-absorbing
+                carbohydrates, essential amino acids, and tailored electrolyte solutions to sustain
+                high power output from the first minute to the last.
               </p>
               <div className="mt-8 space-y-3">
                 <div className="flex items-center gap-3 text-xs font-semibold text-charcoal">
@@ -166,9 +177,7 @@ function SportsNutritionPage() {
                 <h3 className="text-xl md:text-2xl font-display font-medium text-charcoal mb-3">
                   {p.title}
                 </h3>
-                <p className="text-xs text-muted-foreground leading-relaxed">
-                  {p.desc}
-                </p>
+                <p className="text-xs text-muted-foreground leading-relaxed">{p.desc}</p>
               </div>
             </div>
           ))}
@@ -225,7 +234,8 @@ function SportsNutritionPage() {
             Elevate your competitive athletic standard.
           </h2>
           <p className="text-sm text-paper-soft leading-relaxed max-w-xl mx-auto">
-            Book an initial consultation to discover how sports-specific precision nutrition can elevate your endurance, power output, and competitive rankings.
+            Book an initial consultation to discover how sports-specific precision nutrition can
+            elevate your endurance, power output, and competitive rankings.
           </p>
           <div className="pt-4">
             <Button asChild variant="hero">

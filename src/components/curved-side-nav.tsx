@@ -8,7 +8,6 @@
 import { Link } from "@tanstack/react-router";
 import {
   CalendarCheck,
-  ChevronDown,
   Compass,
   House,
   Leaf,
@@ -19,14 +18,12 @@ import {
   PanelLeftOpen,
   ShoppingBag,
   Sparkles,
-  Stethoscope,
   UserRound,
   X,
 } from "lucide-react";
 import { useEffect, useId, useRef, useState } from "react";
 
 import { useCartCount } from "@/lib/cart";
-import { SERVICES } from "@/lib/services-data";
 
 const WHATSAPP = "https://wa.me/919000193486";
 
@@ -56,7 +53,6 @@ export function CurvedSideNav({ mobileOpen, onMobileClose }: Props) {
   const [hover, setHover] = useState(false);
   const [focusIn, setFocusIn] = useState(false);
   const [pinned, setPinned] = useState(false);
-  const [servicesOpen, setServicesOpen] = useState(false);
   const cartCount = useCartCount();
   const gradId = useId().replace(/:/g, "");
 
@@ -223,43 +219,7 @@ export function CurvedSideNav({ mobileOpen, onMobileClose }: Props) {
             {item("/programs", "Wellness Programs", Sparkles)}
             {item("/about", "About Us", Leaf)}
 
-            <div className={`sn-group${servicesOpen ? " is-open" : ""}`}>
-              <button
-                type="button"
-                className="sn-item"
-                aria-expanded={servicesOpen}
-                aria-controls="sn-services"
-                title="Services & Products"
-                onClick={() => {
-                  setServicesOpen((v) => !v);
-                  if (!expanded) setPinned(true);
-                }}
-              >
-                <span className="sn-ico">
-                  <Stethoscope aria-hidden="true" />
-                </span>
-                <span className="sn-label">Services & Products</span>
-                <ChevronDown className="sn-chev sn-label" aria-hidden="true" />
-              </button>
-              <div id="sn-services" className="sn-sub" hidden={!servicesOpen}>
-                <Link to="/services" onClick={go} activeProps={{ className: "is-active" }}>
-                  All coaching services
-                </Link>
-                {SERVICES.map((s) => (
-                  <Link
-                    key={s.slug}
-                    to={s.slug}
-                    onClick={go}
-                    activeProps={{ className: "is-active" }}
-                  >
-                    {s.title}
-                  </Link>
-                ))}
-                <Link to="/products" onClick={go} activeProps={{ className: "is-active" }}>
-                  Shop products
-                </Link>
-              </div>
-            </div>
+            {item("/products", "Products", ShoppingBag)}
 
             {item("/approach", "The Approach", Compass)}
             {item("/stories", "Client Stories", MessageSquareQuote)}

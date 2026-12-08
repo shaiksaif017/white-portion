@@ -202,7 +202,7 @@ function OrderPage() {
                 <MessageCircle className="w-4 h-4" aria-hidden="true" /> QUESTIONS? WHATSAPP US
               </a>
               <Link
-                to="/services-products"
+                to="/products"
                 hash="products"
                 className="block text-[11px] text-muted-foreground hover:text-primary"
               >

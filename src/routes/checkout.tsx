@@ -255,11 +255,7 @@ function CheckoutPage() {
         ) : rows.length === 0 ? (
           <p className="text-sm text-muted-foreground">
             Your cart is empty.{" "}
-            <Link
-              to="/services-products"
-              hash="products"
-              className="text-primary font-semibold underline"
-            >
+            <Link to="/products" hash="products" className="text-primary font-semibold underline">
               Browse products
             </Link>
           </p>

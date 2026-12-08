@@ -85,11 +85,11 @@ function ProductPage() {
           className="text-[11px] text-muted-foreground mb-8 flex flex-wrap items-center gap-1.5"
         >
           <Link
-            to="/services-products"
+            to="/products"
             hash="products"
             className="hover:text-primary inline-flex items-center gap-1"
           >
-            <ArrowLeft className="w-3 h-3" aria-hidden="true" /> Services & Products
+            <ArrowLeft className="w-3 h-3" aria-hidden="true" /> Products
           </Link>
           <span>/</span>
           <Link

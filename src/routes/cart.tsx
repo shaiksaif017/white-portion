@@ -28,7 +28,7 @@ function CartPage() {
       <SiteHeader isSolid />
       <section className="page-section section-wrap bg-cream !pt-10 min-h-[60vh]">
         <Link
-          to="/services-products"
+          to="/products"
           hash="products"
           className="text-[11px] text-muted-foreground hover:text-primary inline-flex items-center gap-1 mb-6"
         >
@@ -47,7 +47,7 @@ function CartPage() {
             <ShoppingBag className="w-10 h-10 text-primary/60" aria-hidden="true" />
             <p className="text-sm text-muted-foreground">Your cart is empty.</p>
             <Link
-              to="/services-products"
+              to="/products"
               hash="products"
               className="inline-flex px-5 py-3 rounded bg-primary text-primary-foreground text-xs font-bold tracking-wider hover:bg-olive-deep transition-colors"
             >

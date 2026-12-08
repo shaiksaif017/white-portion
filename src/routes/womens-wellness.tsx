@@ -47,7 +47,8 @@ const cyclePhases = [
     name: "Ovulatory Phase (Days 14 — 16)",
     tagline: "Peak Energy & Estrogen Clearence",
     desc: "Estrogen and testosterone reach their peak. Energy and strength output are highest. We focus on supporting liver detoxification pathways to clear excess used estrogens cleanly.",
-    nutritionFocus: "Antioxidant berries, fiber-rich seeds (flax/chia), brassica vegetables, hydration.",
+    nutritionFocus:
+      "Antioxidant berries, fiber-rich seeds (flax/chia), brassica vegetables, hydration.",
   },
   {
     phase: "PHASE 03",
@@ -126,12 +127,16 @@ function WomensWellnessPage() {
             Specialised Program · Women's Health & Vitality
           </span>
           <h1>
-            WOMEN'S WELLNESS.<br />
-            HORMONE HARMONY.<br />
+            WOMEN'S WELLNESS.
+            <br />
+            HORMONE HARMONY.
+            <br />
             <em>Sustainable vitality.</em>
           </h1>
           <p className="page-hero-desc">
-            A compassionate, scientifically calculated coaching program designed for women who want to sculpt a lean, toned physique without crash dieting, hormonal depletion, chronic fatigue, or endless restriction.
+            A compassionate, scientifically calculated coaching program designed for women who want
+            to sculpt a lean, toned physique without crash dieting, hormonal depletion, chronic
+            fatigue, or endless restriction.
           </p>
           <div className="page-hero-actions">
             <Button asChild variant="hero">
@@ -140,9 +145,7 @@ function WomensWellnessPage() {
               </Link>
             </Button>
             <Button asChild variant="heroOutline">
-              <Link to="/pcos-nutrition">
-                View PCOS Clinical Support
-              </Link>
+              <Link to="/pcos-nutrition">View PCOS Clinical Support</Link>
             </Button>
           </div>
         </div>
@@ -152,20 +155,36 @@ function WomensWellnessPage() {
       <div className="bg-charcoal text-paper border-b border-rule-light py-6 px-6">
         <div className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           <div>
-            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">Cycle-Synced</span>
-            <span className="text-[11px] text-paper-muted uppercase tracking-wider">Infradian Rhythm Nutrition</span>
+            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">
+              Cycle-Synced
+            </span>
+            <span className="text-[11px] text-paper-muted uppercase tracking-wider">
+              Infradian Rhythm Nutrition
+            </span>
           </div>
           <div>
-            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">1,800 — 2,400+</span>
-            <span className="text-[11px] text-paper-muted uppercase tracking-wider">Restored Daily Caloric Capacity</span>
+            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">
+              1,800 — 2,400+
+            </span>
+            <span className="text-[11px] text-paper-muted uppercase tracking-wider">
+              Restored Daily Caloric Capacity
+            </span>
           </div>
           <div>
-            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">Zero</span>
-            <span className="text-[11px] text-paper-muted uppercase tracking-wider">Arbitrary Restriction or Starvation</span>
+            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">
+              Zero
+            </span>
+            <span className="text-[11px] text-paper-muted uppercase tracking-wider">
+              Arbitrary Restriction or Starvation
+            </span>
           </div>
           <div>
-            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">1-on-1</span>
-            <span className="text-[11px] text-paper-muted uppercase tracking-wider">Dedicated Female Wellness Director</span>
+            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">
+              1-on-1
+            </span>
+            <span className="text-[11px] text-paper-muted uppercase tracking-wider">
+              Dedicated Female Wellness Director
+            </span>
           </div>
         </div>
       </div>
@@ -179,15 +198,28 @@ function WomensWellnessPage() {
               <span>The Endocrine Philosophy</span>
             </div>
             <div className="prose-editorial">
-              <h2>NUTRITION THAT WORKS<br /><em>with your biology, not against it.</em></h2>
+              <h2>
+                NUTRITION THAT WORKS
+                <br />
+                <em>with your biology, not against it.</em>
+              </h2>
               <p>
-                The modern fitness industry was engineered around male hormonal biology, which follows a simple 24-hour circadian rhythm. Women, by contrast, navigate an intricate 28-day infradian rhythm that governs metabolism, carbohydrate utilization, neurotransmitter balance, and physical recovery.
+                The modern fitness industry was engineered around male hormonal biology, which
+                follows a simple 24-hour circadian rhythm. Women, by contrast, navigate an intricate
+                28-day infradian rhythm that governs metabolism, carbohydrate utilization,
+                neurotransmitter balance, and physical recovery.
               </p>
               <p>
-                Subjecting the female body to chronic 1,200-calorie restriction, daily high-intensity interval training, and extreme low-carb protocols triggers a state of low energy availability. The brain perceives a famine, downregulating thyroid T3, suppressing progesterone, and stubbornly retaining midsection visceral fat.
+                Subjecting the female body to chronic 1,200-calorie restriction, daily
+                high-intensity interval training, and extreme low-carb protocols triggers a state of
+                low energy availability. The brain perceives a famine, downregulating thyroid T3,
+                suppressing progesterone, and stubbornly retaining midsection visceral fat.
               </p>
               <p>
-                At {brand.name}, our women's coaching restores your metabolic vitality from the ground up. By supplying adequate fuel and syncing macronutrients with your menstrual cycle, we help you achieve a lean, toned physique while waking up with vibrant energy, glowing skin, and predictable, pain-free cycles.
+                At {brand.name}, our women's coaching restores your metabolic vitality from the
+                ground up. By supplying adequate fuel and syncing macronutrients with your menstrual
+                cycle, we help you achieve a lean, toned physique while waking up with vibrant
+                energy, glowing skin, and predictable, pain-free cycles.
               </p>
               <div className="mt-8 space-y-3">
                 <div className="flex items-center gap-3 text-xs font-semibold text-charcoal">
@@ -200,7 +232,9 @@ function WomensWellnessPage() {
                 </div>
                 <div className="flex items-center gap-3 text-xs font-semibold text-charcoal">
                   <CheckCircle2 className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Empathic weekly check-ins analyzing biofeedback, digestion, and stress</span>
+                  <span>
+                    Empathic weekly check-ins analyzing biofeedback, digestion, and stress
+                  </span>
                 </div>
               </div>
             </div>
@@ -214,7 +248,9 @@ function WomensWellnessPage() {
               height={1024}
               loading="lazy"
             />
-            <span className="image-caption">Whole food nutrition supporting feminine endocrine vitality.</span>
+            <span className="image-caption">
+              Whole food nutrition supporting feminine endocrine vitality.
+            </span>
             <span className="image-number">WPW — W01</span>
           </div>
         </div>
@@ -231,7 +267,8 @@ function WomensWellnessPage() {
             The 4 Biological Phases of Female Nutrition
           </h2>
           <p className="text-xs text-muted-foreground mt-3 leading-relaxed">
-            By shifting your dietary focus across your natural menstrual cycle, cravings are eliminated, energy remains consistent, and body fat is mobilized effortlessly.
+            By shifting your dietary focus across your natural menstrual cycle, cravings are
+            eliminated, energy remains consistent, and body fat is mobilized effortlessly.
           </p>
         </div>
 
@@ -240,24 +277,22 @@ function WomensWellnessPage() {
             <div key={idx} className="page-card !p-8 flex flex-col justify-between">
               <div>
                 <div className="flex items-center justify-between pb-3 border-b border-border mb-4">
-                  <span className="text-xs font-bold text-primary tracking-widest">{phase.phase}</span>
+                  <span className="text-xs font-bold text-primary tracking-widest">
+                    {phase.phase}
+                  </span>
                   <span className="text-[11px] font-semibold text-primary">{phase.tagline}</span>
                 </div>
                 <h3 className="text-xl md:text-2xl font-display font-medium text-charcoal mb-3">
                   {phase.name}
                 </h3>
-                <p className="text-xs text-muted-foreground leading-relaxed mb-6">
-                  {phase.desc}
-                </p>
+                <p className="text-xs text-muted-foreground leading-relaxed mb-6">{phase.desc}</p>
               </div>
 
               <div className="pt-4 border-t border-border">
                 <span className="text-[10px] font-bold text-charcoal uppercase tracking-wider block mb-1">
                   Primary Nutrition Focus:
                 </span>
-                <span className="text-xs font-medium text-primary">
-                  {phase.nutritionFocus}
-                </span>
+                <span className="text-xs font-medium text-primary">{phase.nutritionFocus}</span>
               </div>
             </div>
           ))}
@@ -337,7 +372,8 @@ function WomensWellnessPage() {
             Step into true food freedom and endocrine balance.
           </h2>
           <p className="text-sm text-paper-soft leading-relaxed max-w-xl mx-auto">
-            Book an initial consultation with our women's health directorate. We will analyze your hormonal history and craft your tailored path forward.
+            Book an initial consultation with our women's health directorate. We will analyze your
+            hormonal history and craft your tailored path forward.
           </p>
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button asChild variant="hero">
@@ -346,9 +382,7 @@ function WomensWellnessPage() {
               </Link>
             </Button>
             <Button asChild variant="heroOutline">
-              <Link to="/stories">
-                Read transformation stories
-              </Link>
+              <Link to="/stories">Read transformation stories</Link>
             </Button>
           </div>
         </div>

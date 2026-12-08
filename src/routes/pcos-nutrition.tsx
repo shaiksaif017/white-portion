@@ -39,25 +39,29 @@ const phenotypes = [
     type: "TYPE 01",
     name: "Insulin-Resistant PCOS (~70% of cases)",
     desc: "Elevated fasting insulin triggers the theca cells in the ovaries to oversecrete testosterone, while suppressing Sex Hormone-Binding Globulin (SHBG). Leads to rapid midsection weight gain, intense sugar cravings, and acanthosis nigricans.",
-    solution: "Low-glycemic meal sequencing, protein-fat buffering, inositol optimization, and slow-burning complex carbohydrates.",
+    solution:
+      "Low-glycemic meal sequencing, protein-fat buffering, inositol optimization, and slow-burning complex carbohydrates.",
   },
   {
     type: "TYPE 02",
     name: "Chronic Inflammatory PCOS",
     desc: "Underlying systemic inflammation—often triggered by gut permeability, food sensitivities, or environmental toxins—prevents regular ovulation and elevates inflammatory cytokines like hs-CRP and TNF-alpha.",
-    solution: "Elimination of digestive irritants, high polyphenol-dense whole foods, omega-3 EPA/DHA titration, and gut lining repair.",
+    solution:
+      "Elimination of digestive irritants, high polyphenol-dense whole foods, omega-3 EPA/DHA titration, and gut lining repair.",
   },
   {
     type: "TYPE 03",
     name: "Adrenal PCOS (~10% of cases)",
     desc: "Unlike ovarian PCOS where ovarian testosterone is high, adrenal PCOS is characterized by elevated DHEA-S produced by the adrenal glands during chronic psychological or physiological stress.",
-    solution: "HPA-axis calming protocols, adrenal adaptogen support, strict avoidance of severe caloric deficits, and nervous system regulation.",
+    solution:
+      "HPA-axis calming protocols, adrenal adaptogen support, strict avoidance of severe caloric deficits, and nervous system regulation.",
   },
   {
     type: "TYPE 04",
     name: "Post-Pill PCOS",
     desc: "Occurs when birth control pills are discontinued, causing a temporary androgen rebound while the communication between the pituitary gland and ovaries struggles to restart naturally.",
-    solution: "Nutrient replenishment (B-complex, zinc, magnesium), liver phase II clearance support, and ovarian receptor awakening.",
+    solution:
+      "Nutrient replenishment (B-complex, zinc, magnesium), liver phase II clearance support, and ovarian receptor awakening.",
   },
 ];
 
@@ -118,12 +122,16 @@ function PcosNutritionPage() {
             Clinical Protocol · Specialised Endocrine Care
           </span>
           <h1>
-            PCOS / PCOD NUTRITION.<br />
-            TARGET THE ROOT CAUSE.<br />
+            PCOS / PCOD NUTRITION.
+            <br />
+            TARGET THE ROOT CAUSE.
+            <br />
             <em>Reclaim your vitality.</em>
           </h1>
           <p className="page-hero-desc">
-            You don't need another generic 1,200-calorie starvation diet. You need a scientifically structured, clinical nutritional strategy designed specifically for the unique metabolic landscape of PCOS.
+            You don't need another generic 1,200-calorie starvation diet. You need a scientifically
+            structured, clinical nutritional strategy designed specifically for the unique metabolic
+            landscape of PCOS.
           </p>
           <div className="page-hero-actions">
             <Button asChild variant="hero">
@@ -132,9 +140,7 @@ function PcosNutritionPage() {
               </Link>
             </Button>
             <Button asChild variant="heroOutline">
-              <Link to="/stories">
-                Read client recovery journeys
-              </Link>
+              <Link to="/stories">Read client recovery journeys</Link>
             </Button>
           </div>
         </div>
@@ -144,20 +150,36 @@ function PcosNutritionPage() {
       <div className="bg-charcoal text-paper border-b border-rule-light py-6 px-6">
         <div className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           <div>
-            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">4 Phenotypes</span>
-            <span className="text-[11px] text-paper-muted uppercase tracking-wider">Root-Cause Diagnostic Analysis</span>
+            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">
+              4 Phenotypes
+            </span>
+            <span className="text-[11px] text-paper-muted uppercase tracking-wider">
+              Root-Cause Diagnostic Analysis
+            </span>
           </div>
           <div>
-            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">85%+</span>
-            <span className="text-[11px] text-paper-muted uppercase tracking-wider">Restored Regular 28-32 Day Cycles</span>
+            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">
+              85%+
+            </span>
+            <span className="text-[11px] text-paper-muted uppercase tracking-wider">
+              Restored Regular 28-32 Day Cycles
+            </span>
           </div>
           <div>
-            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">Zero</span>
-            <span className="text-[11px] text-paper-muted uppercase tracking-wider">Starvation or Extreme Deprivation</span>
+            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">
+              Zero
+            </span>
+            <span className="text-[11px] text-paper-muted uppercase tracking-wider">
+              Starvation or Extreme Deprivation
+            </span>
           </div>
           <div>
-            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">Clinical</span>
-            <span className="text-[11px] text-paper-muted uppercase tracking-wider">Insulin & Biomarker Optimization</span>
+            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">
+              Clinical
+            </span>
+            <span className="text-[11px] text-paper-muted uppercase tracking-wider">
+              Insulin & Biomarker Optimization
+            </span>
           </div>
         </div>
       </div>
@@ -171,15 +193,28 @@ function PcosNutritionPage() {
               <span>The Biochemical Reality</span>
             </div>
             <div className="prose-editorial">
-              <h2>PCOS IS A METABOLIC CONDITION,<br /><em>not a personal failure.</em></h2>
+              <h2>
+                PCOS IS A METABOLIC CONDITION,
+                <br />
+                <em>not a personal failure.</em>
+              </h2>
               <p>
-                Too many women with PCOS are dismissed with generic advice to "just lose weight and cut carbs." Yet nobody explains why their body stores energy as visceral fat so readily, why they battle overpowering 3:00 PM sugar crashes, or why their ovaries produce excess androgens.
+                Too many women with PCOS are dismissed with generic advice to "just lose weight and
+                cut carbs." Yet nobody explains why their body stores energy as visceral fat so
+                readily, why they battle overpowering 3:00 PM sugar crashes, or why their ovaries
+                produce excess androgens.
               </p>
               <p>
-                In 70% of PCOS cases, the master driver is hyperinsulinemia. When cells become resistant to insulin, the pancreas compensates by pumping out massive surges of insulin. Excess insulin acts directly on the ovaries, causing them to convert estrogen into testosterone and preventing mature egg release (anovulation).
+                In 70% of PCOS cases, the master driver is hyperinsulinemia. When cells become
+                resistant to insulin, the pancreas compensates by pumping out massive surges of
+                insulin. Excess insulin acts directly on the ovaries, causing them to convert
+                estrogen into testosterone and preventing mature egg release (anovulation).
               </p>
               <p>
-                At {brand.name}, our clinical protocols target the root drivers: cellular insulin sensitivity, gut barrier integrity, and liver hormone clearance. By calming systemic inflammation, we help you reverse hirsutism and acne, melt away stubborn weight, and restore regular, predictable cycles.
+                At {brand.name}, our clinical protocols target the root drivers: cellular insulin
+                sensitivity, gut barrier integrity, and liver hormone clearance. By calming systemic
+                inflammation, we help you reverse hirsutism and acne, melt away stubborn weight, and
+                restore regular, predictable cycles.
               </p>
               <div className="mt-8 space-y-3">
                 <div className="flex items-center gap-3 text-xs font-semibold text-charcoal">
@@ -192,7 +227,10 @@ function PcosNutritionPage() {
                 </div>
                 <div className="flex items-center gap-3 text-xs font-semibold text-charcoal">
                   <CheckCircle2 className="w-4 h-4 text-primary flex-shrink-0" />
-                  <span>Lab work & blood marker audit (Fasting Glucose, Fasting Insulin, DHEA-S, Lipid Profile)</span>
+                  <span>
+                    Lab work & blood marker audit (Fasting Glucose, Fasting Insulin, DHEA-S, Lipid
+                    Profile)
+                  </span>
                 </div>
               </div>
             </div>
@@ -206,7 +244,9 @@ function PcosNutritionPage() {
               height={1024}
               loading="lazy"
             />
-            <span className="image-caption">Clinical nutrition calibrated for cellular insulin sensitivity.</span>
+            <span className="image-caption">
+              Clinical nutrition calibrated for cellular insulin sensitivity.
+            </span>
             <span className="image-number">WPW — PCOS</span>
           </div>
         </div>
@@ -223,7 +263,8 @@ function PcosNutritionPage() {
             The 4 Distinct Phenotypes of PCOS
           </h2>
           <p className="text-xs text-muted-foreground mt-3 leading-relaxed">
-            One size never fits all in hormonal care. We diagnose which specific biological mechanism is driving your symptoms and apply the exact nutritional antidote.
+            One size never fits all in hormonal care. We diagnose which specific biological
+            mechanism is driving your symptoms and apply the exact nutritional antidote.
           </p>
         </div>
 
@@ -231,22 +272,20 @@ function PcosNutritionPage() {
           {phenotypes.map((pt, idx) => (
             <div key={idx} className="page-card !p-8 flex flex-col justify-between">
               <div>
-                <span className="text-xs font-bold text-primary tracking-widest block mb-2">{pt.type}</span>
+                <span className="text-xs font-bold text-primary tracking-widest block mb-2">
+                  {pt.type}
+                </span>
                 <h3 className="text-xl md:text-2xl font-display font-medium text-charcoal mb-3">
                   {pt.name}
                 </h3>
-                <p className="text-xs text-muted-foreground leading-relaxed mb-6">
-                  {pt.desc}
-                </p>
+                <p className="text-xs text-muted-foreground leading-relaxed mb-6">{pt.desc}</p>
               </div>
 
               <div className="pt-4 border-t border-border">
                 <span className="text-[10px] font-bold text-charcoal uppercase tracking-wider block mb-1">
                   Our Nutritional Solution:
                 </span>
-                <p className="text-xs text-primary font-medium leading-relaxed">
-                  {pt.solution}
-                </p>
+                <p className="text-xs text-primary font-medium leading-relaxed">{pt.solution}</p>
               </div>
             </div>
           ))}
@@ -321,7 +360,8 @@ function PcosNutritionPage() {
             Take control of your hormones with clinical precision.
           </h2>
           <p className="text-sm text-paper-soft leading-relaxed max-w-xl mx-auto">
-            Book an in-depth consultation with our specialized clinical nutrition coaches. We will analyze your symptoms and craft your tailored road to recovery.
+            Book an in-depth consultation with our specialized clinical nutrition coaches. We will
+            analyze your symptoms and craft your tailored road to recovery.
           </p>
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button asChild variant="hero">
@@ -330,9 +370,7 @@ function PcosNutritionPage() {
               </Link>
             </Button>
             <Button asChild variant="heroOutline">
-              <Link to="/approach">
-                View our clinical approach
-              </Link>
+              <Link to="/approach">View our clinical approach</Link>
             </Button>
           </div>
         </div>

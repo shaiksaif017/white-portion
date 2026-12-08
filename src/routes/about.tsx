@@ -54,11 +54,13 @@ function AboutPage() {
         <div className="page-hero-inner">
           <span className="page-hero-badge">01 · About The Practice</span>
           <h1>
-            NOT JUST A DIET.<br />
-            A <em>standard</em> built around you.
+            NOT JUST A DIET.
+            <br />A <em>standard</em> built around you.
           </h1>
           <p className="page-hero-desc">
-            {brand.name} was founded on a simple conviction: transformative physique results and true metabolic vitality require ruthless precision, scientific discipline, and personalized guidance.
+            {brand.name} was founded on a simple conviction: transformative physique results and
+            true metabolic vitality require ruthless precision, scientific discipline, and
+            personalized guidance.
           </p>
           <div className="page-hero-actions">
             <Button asChild variant="hero">
@@ -67,9 +69,7 @@ function AboutPage() {
               </Link>
             </Button>
             <Button asChild variant="heroOutline">
-              <Link to="/approach">
-                Explore our approach
-              </Link>
+              <Link to="/approach">Explore our approach</Link>
             </Button>
           </div>
         </div>
@@ -83,12 +83,22 @@ function AboutPage() {
               <span>Our Philosophy</span>
             </div>
             <div className="prose-editorial">
-              <h2>PRECISION OVER<br /><em>guesswork.</em></h2>
+              <h2>
+                PRECISION OVER
+                <br />
+                <em>guesswork.</em>
+              </h2>
               <p>
-                In an industry overflowing with unsustainable fad diets and arbitrary restrictions, {brand.name} provides an intelligent, structured antidote. We believe your physique is a direct reflection of your daily habits, metabolic health, and nutritional strategy.
+                In an industry overflowing with unsustainable fad diets and arbitrary restrictions,{" "}
+                {brand.name} provides an intelligent, structured antidote. We believe your physique
+                is a direct reflection of your daily habits, metabolic health, and nutritional
+                strategy.
               </p>
               <p>
-                Whether our clients are elite physique competitors striving for single-digit body fat or busy professionals navigating hormonal conditions like PCOS/PCOD, our protocols are engineered for clear, repeatable results without compromising well-being.
+                Whether our clients are elite physique competitors striving for single-digit body
+                fat or busy professionals navigating hormonal conditions like PCOS/PCOD, our
+                protocols are engineered for clear, repeatable results without compromising
+                well-being.
               </p>
               <div className="mt-8 space-y-3">
                 <div className="flex items-center gap-3 text-xs font-semibold text-charcoal">
@@ -115,7 +125,9 @@ function AboutPage() {
               height={1024}
               loading="lazy"
             />
-            <span className="image-caption">Bespoke nutrition protocols crafted for the individual.</span>
+            <span className="image-caption">
+              Bespoke nutrition protocols crafted for the individual.
+            </span>
             <span className="image-number">WPW — 02</span>
           </div>
         </div>
@@ -148,9 +160,16 @@ function AboutPage() {
         <div className="belief-overlay" />
         <div className="belief-content">
           <p className="eyebrow">The standard is yours to set</p>
-          <h2>THE WORK<br />SPEAKS<br /><em>for itself.</em></h2>
+          <h2>
+            THE WORK
+            <br />
+            SPEAKS
+            <br />
+            <em>for itself.</em>
+          </h2>
           <p>
-            We don't sell shortcuts. We design comprehensive, unshakeable blueprints and support you through every stage of execution.
+            We don't sell shortcuts. We design comprehensive, unshakeable blueprints and support you
+            through every stage of execution.
           </p>
           <Link to="/contact" className="light-link">
             Speak with our coaching team <ArrowUpRight aria-hidden="true" />

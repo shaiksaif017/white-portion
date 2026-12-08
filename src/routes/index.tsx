@@ -107,10 +107,10 @@ const conditions = [
     text: "Fuelling for training, performance and recovery.",
   },
   {
-    to: "/services",
+    to: "/programs",
     icon: Stethoscope,
-    title: "All services",
-    text: "Diabetes, hypertension and every service we offer.",
+    title: "All programs",
+    text: "Five programs, online or in-clinic, for 1, 3 or 6 months.",
   },
 ];
 
@@ -319,8 +319,8 @@ function HomePage() {
                 Support for <em>every goal.</em>
               </h2>
             </div>
-            <Link to="/services" className="text-link">
-              All services <ArrowUpRight aria-hidden="true" />
+            <Link to="/programs" className="text-link">
+              All programs <ArrowUpRight aria-hidden="true" />
             </Link>
           </div>
           <div className="cond-grid reveal">

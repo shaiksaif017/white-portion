@@ -91,7 +91,9 @@ function BookAppointmentPage() {
     formRef.current?.scrollIntoView({ behavior: "smooth" });
   }
 
-  function handleInputChange(e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) {
+  function handleInputChange(
+    e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>,
+  ) {
     const { name, value, type } = e.target;
     if (type === "checkbox") {
       const checked = (e.target as HTMLInputElement).checked;
@@ -127,7 +129,9 @@ function BookAppointmentPage() {
         if (!formData.privacyConsent) {
           setErrorMessage("Please accept the privacy consent to proceed.");
         } else {
-          setErrorMessage("Please complete all required fields (Name, Phone, Email, Fitness Goal).");
+          setErrorMessage(
+            "Please complete all required fields (Name, Phone, Email, Fitness Goal).",
+          );
         }
       }
       return;
@@ -171,7 +175,10 @@ function BookAppointmentPage() {
     try {
       result = await submitBooking({ data: bookingPayload });
     } catch {
-      result = { ok: false, error: "Could not reach the server. Please check your connection and try again." };
+      result = {
+        ok: false,
+        error: "Could not reach the server. Please check your connection and try again.",
+      };
     }
 
     if (!result.ok) {
@@ -204,20 +211,20 @@ function BookAppointmentPage() {
             PERSONALISED COACHING STARTS HERE
           </span>
           <h1>
-            YOUR GOALS<br />
+            YOUR GOALS
+            <br />
             DESERVE <em>a plan.</em>
           </h1>
           <p className="page-hero-desc">
-            Whether you're working towards a stronger physique, better nutritional habits, weight management, or personalised wellness support, let's begin by understanding your goals.
+            Whether you're working towards a stronger physique, better nutritional habits, weight
+            management, or personalised wellness support, let's begin by understanding your goals.
           </p>
           <div className="page-hero-actions">
             <Button onClick={scrollToForm} variant="hero">
               BOOK YOUR CONSULTATION <ArrowUpRight className="w-4 h-4 ml-2" />
             </Button>
             <Button asChild variant="heroOutline">
-              <Link to="/approach">
-                Explore our approach
-              </Link>
+              <Link to="/approach">Explore our approach</Link>
             </Button>
           </div>
         </div>
@@ -257,14 +264,17 @@ function BookAppointmentPage() {
                 YOUR REQUEST HAS BEEN RECEIVED.
               </h2>
               <p className="text-sm text-paper-soft max-w-lg mx-auto leading-relaxed">
-                Thank you for choosing {brand.name}. Your consultation request has been submitted successfully. We will contact you to confirm your appointment.
+                Thank you for choosing {brand.name}. Your consultation request has been submitted
+                successfully. We will contact you to confirm your appointment.
               </p>
             </div>
 
             {/* Booking Details Ticket */}
             <div className="bg-paper/5 border border-rule-light p-6 md:p-8 rounded space-y-6 mb-10">
               <div className="flex items-center justify-between pb-4 border-b border-rule-light">
-                <span className="text-xs text-paper-muted uppercase tracking-wider">Booking Reference:</span>
+                <span className="text-xs text-paper-muted uppercase tracking-wider">
+                  Booking Reference:
+                </span>
                 <span className="text-base md:text-lg font-mono font-bold text-gold-accent">
                   {confirmedBooking.booking_reference}
                 </span>
@@ -273,21 +283,28 @@ function BookAppointmentPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs">
                 <div>
                   <span className="text-paper-muted block mb-1">Selected Service:</span>
-                  <span className="font-semibold text-paper text-sm">{confirmedBooking.service}</span>
+                  <span className="font-semibold text-paper text-sm">
+                    {confirmedBooking.service}
+                  </span>
                 </div>
                 <div>
                   <span className="text-paper-muted block mb-1">Appointment Format:</span>
-                  <span className="font-semibold text-paper text-sm">{confirmedBooking.appointment_type}</span>
+                  <span className="font-semibold text-paper text-sm">
+                    {confirmedBooking.appointment_type}
+                  </span>
                 </div>
                 <div>
                   <span className="text-paper-muted block mb-1">Requested Date:</span>
                   <span className="font-semibold text-paper text-sm">
-                    {new Date(`${confirmedBooking.appointment_date}T00:00:00`).toLocaleDateString("en-US", {
-                      weekday: "long",
-                      month: "long",
-                      day: "numeric",
-                      year: "numeric",
-                    })}
+                    {new Date(`${confirmedBooking.appointment_date}T00:00:00`).toLocaleDateString(
+                      "en-US",
+                      {
+                        weekday: "long",
+                        month: "long",
+                        day: "numeric",
+                        year: "numeric",
+                      },
+                    )}
                   </span>
                 </div>
                 <div>
@@ -298,7 +315,9 @@ function BookAppointmentPage() {
                 </div>
                 <div>
                   <span className="text-paper-muted block mb-1">Client Name:</span>
-                  <span className="font-semibold text-paper text-sm">{confirmedBooking.full_name}</span>
+                  <span className="font-semibold text-paper text-sm">
+                    {confirmedBooking.full_name}
+                  </span>
                 </div>
                 <div>
                   <span className="text-paper-muted block mb-1">Contact Email / Phone:</span>
@@ -311,11 +330,13 @@ function BookAppointmentPage() {
               <div className="pt-4 border-t border-rule-light text-xs text-paper-muted">
                 {confirmedBooking.appointment_type === "In-Person Consultation" ? (
                   <p>
-                    <strong className="text-gold-accent">Studio Location:</strong> {settings.businessLocation}
+                    <strong className="text-gold-accent">Studio Location:</strong>{" "}
+                    {settings.businessLocation}
                   </p>
                 ) : (
                   <p>
-                    <strong className="text-gold-accent">Meeting Access:</strong> Private encrypted video conference link will be sent upon consultation verification.
+                    <strong className="text-gold-accent">Meeting Access:</strong> Private encrypted
+                    video conference link will be sent upon consultation verification.
                   </p>
                 )}
               </div>
@@ -336,9 +357,7 @@ function BookAppointmentPage() {
               </Button>
 
               <Button asChild variant="heroOutline" className="w-full sm:w-auto">
-                <Link to="/">
-                  RETURN TO HOME
-                </Link>
+                <Link to="/">RETURN TO HOME</Link>
               </Button>
             </div>
           </div>
@@ -349,7 +368,9 @@ function BookAppointmentPage() {
                 Online booking is temporarily unavailable. Please{" "}
                 <a
                   className="underline font-semibold"
-                  href={whatsappUrl("Hello White Portion Wellness! I'd like to book a consultation.")}
+                  href={whatsappUrl(
+                    "Hello White Portion Wellness! I'd like to book a consultation.",
+                  )}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -465,7 +486,8 @@ function BookAppointmentPage() {
                       Select Appointment Format
                     </h3>
                     <p className="text-xs text-muted-foreground mt-1">
-                      Choose whether you prefer a remote video consultation or an in-person studio visit.
+                      Choose whether you prefer a remote video consultation or an in-person studio
+                      visit.
                     </p>
                   </div>
 
@@ -495,7 +517,9 @@ function BookAppointmentPage() {
                         Online Consultation
                       </h4>
                       <p className="text-xs text-muted-foreground leading-relaxed">
-                        High-definition 1-on-1 private video conference. Ideal for domestic and international clients. You will receive private meeting credentials upon booking review.
+                        High-definition 1-on-1 private video conference. Ideal for domestic and
+                        international clients. You will receive private meeting credentials upon
+                        booking review.
                       </p>
                       <div className="pt-2 text-[11px] font-semibold text-primary">
                         ✓ Accessible worldwide · Encrypted video conference
@@ -527,7 +551,8 @@ function BookAppointmentPage() {
                         In-Person Consultation
                       </h4>
                       <p className="text-xs text-muted-foreground leading-relaxed">
-                        Meet directly with our directorate at our private assessment facility for caliper body composition analysis and in-depth strategy review.
+                        Meet directly with our directorate at our private assessment facility for
+                        caliper body composition analysis and in-depth strategy review.
                       </p>
                       <div className="pt-2 text-[11px] font-semibold text-olive-deep bg-secondary/80 p-2.5 rounded border border-border">
                         <strong>Studio Location:</strong> {settings.businessLocation}
@@ -555,7 +580,8 @@ function BookAppointmentPage() {
                       Choose Date & Time Slot
                     </h3>
                     <p className="text-xs text-muted-foreground mt-1">
-                      Our booking calendar displays real-time slot availability based on current coaching schedules.
+                      Our booking calendar displays real-time slot availability based on current
+                      coaching schedules.
                     </p>
                   </div>
 
@@ -588,7 +614,8 @@ function BookAppointmentPage() {
                       Client Background & Details
                     </h3>
                     <p className="text-xs text-muted-foreground mt-1">
-                      Please supply accurate contact details and goals so our coaches can review your profile in advance.
+                      Please supply accurate contact details and goals so our coaches can review
+                      your profile in advance.
                     </p>
                   </div>
 
@@ -789,7 +816,9 @@ function BookAppointmentPage() {
                         className="mt-0.5 w-4 h-4 rounded border-border text-primary focus:ring-primary cursor-pointer"
                       />
                       <span className="text-xs text-muted-foreground leading-relaxed">
-                        I agree to be contacted by White Portion Wellness regarding my consultation request and understand that my information will be handled according to the privacy policy. *
+                        I agree to be contacted by White Portion Wellness regarding my consultation
+                        request and understand that my information will be handled according to the
+                        privacy policy. *
                       </span>
                     </label>
                   </div>
@@ -814,7 +843,8 @@ function BookAppointmentPage() {
                       Review Appointment Summary
                     </h3>
                     <p className="text-xs text-muted-foreground mt-1">
-                      Please verify your consultation parameters. You can click Edit on any section to adjust your details before final dispatch.
+                      Please verify your consultation parameters. You can click Edit on any section
+                      to adjust your details before final dispatch.
                     </p>
                   </div>
 
@@ -878,7 +908,8 @@ function BookAppointmentPage() {
                           at {appointmentTime}
                         </h4>
                         <span className="text-xs text-muted-foreground">
-                          Timezone: {settings.businessTimezone} ({settings.slotDurationMinutes} min session)
+                          Timezone: {settings.businessTimezone} ({settings.slotDurationMinutes} min
+                          session)
                         </span>
                       </div>
                       <button
@@ -903,11 +934,13 @@ function BookAppointmentPage() {
                           {formData.email} · {formData.phone}
                         </p>
                         <p className="text-xs text-muted-foreground">
-                          <span className="font-semibold text-charcoal">Primary Goal:</span> {formData.fitnessGoal}
+                          <span className="font-semibold text-charcoal">Primary Goal:</span>{" "}
+                          {formData.fitnessGoal}
                         </p>
                         {formData.dietaryPreferences && (
                           <p className="text-xs text-muted-foreground">
-                            <span className="font-semibold text-charcoal">Diet:</span> {formData.dietaryPreferences}
+                            <span className="font-semibold text-charcoal">Diet:</span>{" "}
+                            {formData.dietaryPreferences}
                           </p>
                         )}
                       </div>
@@ -980,12 +1013,20 @@ function BookAppointmentPage() {
               <span>The Consultation Experience</span>
             </div>
             <div className="prose-editorial">
-              <h2>A PRIVATE AUDIT OF<br /><em>your biological baseline.</em></h2>
+              <h2>
+                A PRIVATE AUDIT OF
+                <br />
+                <em>your biological baseline.</em>
+              </h2>
               <p>
-                Your initial consultation is not a high-pressure sales pitch. It is an objective, in-depth strategic assessment designed to understand your physiological history, metabolic rate, lifestyle pressures, and exact physique ambitions.
+                Your initial consultation is not a high-pressure sales pitch. It is an objective,
+                in-depth strategic assessment designed to understand your physiological history,
+                metabolic rate, lifestyle pressures, and exact physique ambitions.
               </p>
               <p>
-                Whether conducted virtually across time zones or in our private studio, you will walk away with crystalline clarity regarding the nutritional architecture required to unlock your next standard.
+                Whether conducted virtually across time zones or in our private studio, you will
+                walk away with crystalline clarity regarding the nutritional architecture required
+                to unlock your next standard.
               </p>
             </div>
           </div>

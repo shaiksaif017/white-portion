@@ -131,7 +131,7 @@ function ProductsPage() {
               </Link>
             </Button>
             <Button asChild variant="heroOutline">
-              <Link to="/services">View coaching services</Link>
+              <Link to="/programs">View wellness programs</Link>
             </Button>
           </div>
         </div>

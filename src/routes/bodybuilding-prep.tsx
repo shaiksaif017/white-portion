@@ -145,12 +145,16 @@ function BodybuildingPrepPage() {
             Elite Competitive Tier · Stage Preparation & Conditioning
           </span>
           <h1>
-            BODYBUILDING PREP.<br />
-            SURGICAL CONDITIONING.<br />
+            BODYBUILDING PREP.
+            <br />
+            SURGICAL CONDITIONING.
+            <br />
             <em>Stage victory.</em>
           </h1>
           <p className="page-hero-desc">
-            For competitive physique athletes who refuse to leave their outcome to chance. Every calorie, macro ratio, water volume, and posing angle audited with relentless scientific precision.
+            For competitive physique athletes who refuse to leave their outcome to chance. Every
+            calorie, macro ratio, water volume, and posing angle audited with relentless scientific
+            precision.
           </p>
           <div className="page-hero-actions">
             <Button asChild variant="hero">
@@ -159,9 +163,7 @@ function BodybuildingPrepPage() {
               </Link>
             </Button>
             <Button asChild variant="heroOutline">
-              <Link to="/approach">
-                Explore our 4-stage process
-              </Link>
+              <Link to="/approach">Explore our 4-stage process</Link>
             </Button>
           </div>
         </div>
@@ -171,20 +173,36 @@ function BodybuildingPrepPage() {
       <div className="bg-charcoal text-paper border-b border-rule-light py-6 px-6">
         <div className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           <div>
-            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">16 — 24 Weeks</span>
-            <span className="text-[11px] text-paper-muted uppercase tracking-wider">Methodical Staged Deficit</span>
+            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">
+              16 — 24 Weeks
+            </span>
+            <span className="text-[11px] text-paper-muted uppercase tracking-wider">
+              Methodical Staged Deficit
+            </span>
           </div>
           <div>
-            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">Sub-5% / Sub-10%</span>
-            <span className="text-[11px] text-paper-muted uppercase tracking-wider">Men / Women Stage Leanness</span>
+            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">
+              Sub-5% / Sub-10%
+            </span>
+            <span className="text-[11px] text-paper-muted uppercase tracking-wider">
+              Men / Women Stage Leanness
+            </span>
           </div>
           <div>
-            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">Zero Guesswork</span>
-            <span className="text-[11px] text-paper-muted uppercase tracking-wider">Surgical Peak Week Protocol</span>
+            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">
+              Zero Guesswork
+            </span>
+            <span className="text-[11px] text-paper-muted uppercase tracking-wider">
+              Surgical Peak Week Protocol
+            </span>
           </div>
           <div>
-            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">100% Guaranteed</span>
-            <span className="text-[11px] text-paper-muted uppercase tracking-wider">Post-Show Reverse Diet Program</span>
+            <span className="text-2xl md:text-3xl font-display font-medium text-gold-accent block">
+              100% Guaranteed
+            </span>
+            <span className="text-[11px] text-paper-muted uppercase tracking-wider">
+              Post-Show Reverse Diet Program
+            </span>
           </div>
         </div>
       </div>
@@ -198,12 +216,23 @@ function BodybuildingPrepPage() {
               <span>The Competitive Standard</span>
             </div>
             <div className="prose-editorial">
-              <h2>CONDITIONING IS WON<br /><em>in the final millimeter.</em></h2>
+              <h2>
+                CONDITIONING IS WON
+                <br />
+                <em>in the final millimeter.</em>
+              </h2>
               <p>
-                Stepping onto a bodybuilding stage requires an extreme standard of conditioning: paper-thin skin, deep striations through the glutes and lower back, vascularity, and 3-dimensional muscle fullness. Achieving this while preserving every gram of hard-earned muscle demands complete mastery over human biochemistry.
+                Stepping onto a bodybuilding stage requires an extreme standard of conditioning:
+                paper-thin skin, deep striations through the glutes and lower back, vascularity, and
+                3-dimensional muscle fullness. Achieving this while preserving every gram of
+                hard-earned muscle demands complete mastery over human biochemistry.
               </p>
               <p>
-                At {brand.name}, our contest preparation protocols cater to Men's Physique, Classic Physique, Bodybuilding, Bikini, Figure, and Wellness athletes. We reject dangerous dehydrating bro-science and reckless starvation. Instead, we utilize high-protein sparing protocols, structured refeeds, and scientific peak week manipulation of sodium, potassium, and glycogen.
+                At {brand.name}, our contest preparation protocols cater to Men's Physique, Classic
+                Physique, Bodybuilding, Bikini, Figure, and Wellness athletes. We reject dangerous
+                dehydrating bro-science and reckless starvation. Instead, we utilize high-protein
+                sparing protocols, structured refeeds, and scientific peak week manipulation of
+                sodium, potassium, and glycogen.
               </p>
               <div className="mt-8 space-y-3">
                 <div className="flex items-center gap-3 text-xs font-semibold text-charcoal">
@@ -230,7 +259,9 @@ function BodybuildingPrepPage() {
               height={1152}
               loading="lazy"
             />
-            <span className="image-caption">Surgical conditioning. Flawless stage presentation.</span>
+            <span className="image-caption">
+              Surgical conditioning. Flawless stage presentation.
+            </span>
             <span className="image-number">WPW — BB01</span>
           </div>
         </div>
@@ -247,7 +278,8 @@ function BodybuildingPrepPage() {
             The 4 Phases of Stage Preparation
           </h2>
           <p className="text-xs text-muted-foreground mt-3 leading-relaxed">
-            From the off-season building phase through peak week execution and post-show recovery, our athlete prep is a comprehensive full-cycle partnership.
+            From the off-season building phase through peak week execution and post-show recovery,
+            our athlete prep is a comprehensive full-cycle partnership.
           </p>
         </div>
 
@@ -256,7 +288,9 @@ function BodybuildingPrepPage() {
             <div key={idx} className="page-card !p-8 flex flex-col justify-between">
               <div>
                 <div className="flex items-center justify-between pb-3 border-b border-border mb-4">
-                  <span className="text-xs font-bold text-primary tracking-widest">{phase.phase}</span>
+                  <span className="text-xs font-bold text-primary tracking-widest">
+                    {phase.phase}
+                  </span>
                   <span className="text-[11px] font-semibold text-olive-deep bg-background px-2.5 py-0.5 rounded border border-border">
                     {phase.timeline}
                   </span>
@@ -264,9 +298,7 @@ function BodybuildingPrepPage() {
                 <h3 className="text-xl md:text-2xl font-display font-medium text-charcoal mb-3">
                   {phase.title}
                 </h3>
-                <p className="text-xs text-muted-foreground leading-relaxed mb-6">
-                  {phase.desc}
-                </p>
+                <p className="text-xs text-muted-foreground leading-relaxed mb-6">{phase.desc}</p>
               </div>
 
               <div className="pt-4 border-t border-border space-y-2">
@@ -354,7 +386,8 @@ function BodybuildingPrepPage() {
             Step on stage at your absolute best.
           </h2>
           <p className="text-sm text-paper-soft leading-relaxed max-w-xl mx-auto">
-            Athlete roster spots are strictly limited per season to ensure comprehensive daily supervision and peak week precision.
+            Athlete roster spots are strictly limited per season to ensure comprehensive daily
+            supervision and peak week precision.
           </p>
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button asChild variant="hero">
@@ -363,9 +396,7 @@ function BodybuildingPrepPage() {
               </Link>
             </Button>
             <Button asChild variant="heroOutline">
-              <Link to="/stories">
-                View contest champions
-              </Link>
+              <Link to="/stories">View contest champions</Link>
             </Button>
           </div>
         </div>

@@ -50,12 +50,15 @@ function ContactPage() {
         <div className="page-hero-inner">
           <span className="page-hero-badge">06 · Initial Consultation</span>
           <h1>
-            YOUR NEXT PHYSIQUE<br />
-            STARTS WITH<br />
+            YOUR NEXT PHYSIQUE
+            <br />
+            STARTS WITH
+            <br />
             <em>a deliberate plan.</em>
           </h1>
           <p className="page-hero-desc">
-            Take the first step toward structured, evidence-based nutrition and physique coaching. Use our real-time interactive calendar to reserve an online or studio consultation.
+            Take the first step toward structured, evidence-based nutrition and physique coaching.
+            Use our real-time interactive calendar to reserve an online or studio consultation.
           </p>
           <div className="pt-2">
             <Button asChild variant="hero">
@@ -75,9 +78,15 @@ function ContactPage() {
               <span>The Intake Process</span>
             </div>
             <div className="prose-editorial">
-              <h2>DIRECT ACCESS.<br /><em>Considered review.</em></h2>
+              <h2>
+                DIRECT ACCESS.
+                <br />
+                <em>Considered review.</em>
+              </h2>
               <p>
-                Every enquiry is personally reviewed by our coaching directors. We carefully evaluate your current baseline, goals, and schedule to ensure our coaching philosophy matches your commitment level.
+                Every enquiry is personally reviewed by our coaching directors. We carefully
+                evaluate your current baseline, goals, and schedule to ensure our coaching
+                philosophy matches your commitment level.
               </p>
             </div>
 
@@ -85,7 +94,9 @@ function ContactPage() {
               <div className="flex items-start gap-4 p-4 bg-secondary/80 rounded border border-border">
                 <MessageSquare className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
                 <div>
-                  <h4 className="text-xs font-bold text-charcoal uppercase tracking-wider">Fast-Track Via WhatsApp</h4>
+                  <h4 className="text-xs font-bold text-charcoal uppercase tracking-wider">
+                    Fast-Track Via WhatsApp
+                  </h4>
                   <p className="text-xs text-muted-foreground mt-1">
                     Direct communication with our admissions team for immediate questions.
                   </p>
@@ -95,9 +106,12 @@ function ContactPage() {
               <div className="flex items-start gap-4 p-4 bg-secondary/80 rounded border border-border">
                 <Clock className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
                 <div>
-                  <h4 className="text-xs font-bold text-charcoal uppercase tracking-wider">Response Window</h4>
+                  <h4 className="text-xs font-bold text-charcoal uppercase tracking-wider">
+                    Response Window
+                  </h4>
                   <p className="text-xs text-muted-foreground mt-1">
-                    All consultation applications receive a structured reply within 24 business hours.
+                    All consultation applications receive a structured reply within 24 business
+                    hours.
                   </p>
                 </div>
               </div>
@@ -105,7 +119,9 @@ function ContactPage() {
               <div className="flex items-start gap-4 p-4 bg-secondary/80 rounded border border-border">
                 <CheckCircle2 className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
                 <div>
-                  <h4 className="text-xs font-bold text-charcoal uppercase tracking-wider">Zero Obligation Assessment</h4>
+                  <h4 className="text-xs font-bold text-charcoal uppercase tracking-wider">
+                    Zero Obligation Assessment
+                  </h4>
                   <p className="text-xs text-muted-foreground mt-1">
                     Initial intake analysis provides actionable clarity whether you proceed or not.
                   </p>
@@ -116,7 +132,9 @@ function ContactPage() {
 
           <div className="lg:col-span-7 bg-charcoal text-paper p-8 md:p-12 rounded border border-rule-light">
             <div className="mb-8">
-              <span className="text-xs font-bold text-gold-accent tracking-widest uppercase">Consultation Application</span>
+              <span className="text-xs font-bold text-gold-accent tracking-widest uppercase">
+                Consultation Application
+              </span>
               <h3 className="text-2xl md:text-3xl font-display font-medium mt-1">
                 Tell us about your goals.
               </h3>
@@ -125,7 +143,10 @@ function ContactPage() {
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
-                  <label htmlFor="name" className="block text-xs font-bold uppercase tracking-wider text-paper-soft mb-2">
+                  <label
+                    htmlFor="name"
+                    className="block text-xs font-bold uppercase tracking-wider text-paper-soft mb-2"
+                  >
                     Full Name *
                   </label>
                   <input
@@ -139,7 +160,10 @@ function ContactPage() {
                 </div>
 
                 <div>
-                  <label htmlFor="email" className="block text-xs font-bold uppercase tracking-wider text-paper-soft mb-2">
+                  <label
+                    htmlFor="email"
+                    className="block text-xs font-bold uppercase tracking-wider text-paper-soft mb-2"
+                  >
                     Email Address *
                   </label>
                   <input
@@ -155,7 +179,10 @@ function ContactPage() {
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
-                  <label htmlFor="phone" className="block text-xs font-bold uppercase tracking-wider text-paper-soft mb-2">
+                  <label
+                    htmlFor="phone"
+                    className="block text-xs font-bold uppercase tracking-wider text-paper-soft mb-2"
+                  >
                     Phone / WhatsApp Number
                   </label>
                   <input
@@ -168,7 +195,10 @@ function ContactPage() {
                 </div>
 
                 <div>
-                  <label htmlFor="experience" className="block text-xs font-bold uppercase tracking-wider text-paper-soft mb-2">
+                  <label
+                    htmlFor="experience"
+                    className="block text-xs font-bold uppercase tracking-wider text-paper-soft mb-2"
+                  >
                     Training Experience *
                   </label>
                   <select
@@ -181,13 +211,18 @@ function ContactPage() {
                     <option value="Beginner (< 1 year)">Beginner (&lt; 1 year)</option>
                     <option value="Intermediate (1-3 years)">Intermediate (1-3 years)</option>
                     <option value="Advanced (3-6 years)">Advanced (3-6 years)</option>
-                    <option value="Competitive Physique Athlete">Competitive Physique Athlete</option>
+                    <option value="Competitive Physique Athlete">
+                      Competitive Physique Athlete
+                    </option>
                   </select>
                 </div>
               </div>
 
               <div>
-                <label htmlFor="focus" className="block text-xs font-bold uppercase tracking-wider text-paper-soft mb-2">
+                <label
+                  htmlFor="focus"
+                  className="block text-xs font-bold uppercase tracking-wider text-paper-soft mb-2"
+                >
                   Primary Coaching Focus *
                 </label>
                 <select
@@ -197,19 +232,28 @@ function ContactPage() {
                   required
                   className="w-full bg-olive-deep border border-rule-light rounded p-3 text-xs text-paper focus:border-gold-accent focus:outline-none"
                 >
-                  <option value="" disabled>Select an area of focus</option>
+                  <option value="" disabled>
+                    Select an area of focus
+                  </option>
                   <option value="Personalised Diet Planning">Personalised Diet Planning</option>
                   <option value="Men's Coaching & Hypertrophy">Men's Coaching & Hypertrophy</option>
                   <option value="Women's Wellness & Hormones">Women's Wellness & Hormones</option>
-                  <option value="PCOS / PCOD Clinical Nutrition">PCOS / PCOD Clinical Nutrition</option>
-                  <option value="Bodybuilding & Contest Preparation">Bodybuilding & Contest Preparation</option>
+                  <option value="PCOS / PCOD Clinical Nutrition">
+                    PCOS / PCOD Clinical Nutrition
+                  </option>
+                  <option value="Bodybuilding & Contest Preparation">
+                    Bodybuilding & Contest Preparation
+                  </option>
                   <option value="Fat Loss & Advanced Cutting">Fat Loss & Advanced Cutting</option>
                   <option value="Sports Performance Nutrition">Sports Performance Nutrition</option>
                 </select>
               </div>
 
               <div>
-                <label htmlFor="goals" className="block text-xs font-bold uppercase tracking-wider text-paper-soft mb-2">
+                <label
+                  htmlFor="goals"
+                  className="block text-xs font-bold uppercase tracking-wider text-paper-soft mb-2"
+                >
                   What are you working toward? Any health or metabolic history? *
                 </label>
                 <textarea
@@ -222,18 +266,24 @@ function ContactPage() {
                 />
               </div>
 
-              <Button type="submit" variant="hero" className="w-full !min-h-[50px] !text-xs font-bold tracking-wider">
+              <Button
+                type="submit"
+                variant="hero"
+                className="w-full !min-h-[50px] !text-xs font-bold tracking-wider"
+              >
                 Send Application via WhatsApp <ArrowUpRight className="w-4 h-4 ml-2" />
               </Button>
 
               {submitted && (
                 <div className="p-4 bg-primary/20 border border-primary text-gold-accent rounded text-xs leading-relaxed">
-                  ✓ Your application has been compiled! A direct WhatsApp conversation has opened. Review your summary and tap send to connect immediately.
+                  ✓ Your application has been compiled! A direct WhatsApp conversation has opened.
+                  Review your summary and tap send to connect immediately.
                 </div>
               )}
 
               <p className="text-[10px] text-paper-faint text-center">
-                Your details are strictly confidential and will never be shared. By submitting, you agree to receive direct coaching communications from {brand.name}.
+                Your details are strictly confidential and will never be shared. By submitting, you
+                agree to receive direct coaching communications from {brand.name}.
               </p>
             </form>
           </div>

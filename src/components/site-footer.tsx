@@ -46,9 +46,6 @@ export function SiteFooter() {
                 <Link to="/programs">{p.name}</Link>
               </li>
             ))}
-            <li>
-              <Link to="/services">Coaching services</Link>
-            </li>
           </ul>
         </nav>
 

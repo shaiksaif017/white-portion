@@ -81,11 +81,14 @@ function ApproachPage() {
         <div className="page-hero-inner">
           <span className="page-hero-badge">03 · The Methodology</span>
           <h1>
-            PRECISION IN<br />
+            PRECISION IN
+            <br />
             EVERY <em>portion.</em>
           </h1>
           <p className="page-hero-desc">
-            Our 4-stage systematic methodology replaces erratic guesswork with predictable, evidence-based results. Every client receives an evolving strategy engineered for their individual biology.
+            Our 4-stage systematic methodology replaces erratic guesswork with predictable,
+            evidence-based results. Every client receives an evolving strategy engineered for their
+            individual biology.
           </p>
           <div className="page-hero-actions">
             <Button asChild variant="hero">
@@ -94,9 +97,7 @@ function ApproachPage() {
               </Link>
             </Button>
             <Button asChild variant="heroOutline">
-              <Link to="/services">
-                View coaching programs
-              </Link>
+              <Link to="/programs">View coaching programs</Link>
             </Button>
           </div>
         </div>
@@ -112,7 +113,8 @@ function ApproachPage() {
             A framework designed to evolve with your progress.
           </h2>
           <p className="text-sm text-muted-foreground mt-4 leading-relaxed">
-            Unlike cookie-cutter PDF meal plans that remain static for months, the {brand.name} system is a living, responsive partnership. Here is how your transformation unfolds:
+            Unlike cookie-cutter PDF meal plans that remain static for months, the {brand.name}{" "}
+            system is a living, responsive partnership. Here is how your transformation unfolds:
           </p>
         </div>
 
@@ -121,7 +123,9 @@ function ApproachPage() {
             <div key={stage.number} className="page-card !p-8 md:!p-12 border-l-4 border-l-primary">
               <div className="flex flex-col md:flex-row md:items-baseline justify-between gap-4 border-b border-border pb-6 mb-6">
                 <div>
-                  <span className="text-xs font-bold text-primary tracking-widest">STAGE {stage.number}</span>
+                  <span className="text-xs font-bold text-primary tracking-widest">
+                    STAGE {stage.number}
+                  </span>
                   <h3 className="text-3xl md:text-4xl font-display font-medium text-charcoal mt-1">
                     {stage.name}
                   </h3>
@@ -139,7 +143,10 @@ function ApproachPage() {
                 </span>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {stage.details.map((detail, idx) => (
-                    <div key={idx} className="flex items-center gap-3 text-xs text-charcoal bg-secondary/70 p-3 rounded">
+                    <div
+                      key={idx}
+                      className="flex items-center gap-3 text-xs text-charcoal bg-secondary/70 p-3 rounded"
+                    >
                       <span className="w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0" />
                       <span>{detail}</span>
                     </div>
@@ -154,12 +161,16 @@ function ApproachPage() {
       <section className="page-section section-wrap bg-olive-deep text-paper">
         <div className="editorial-grid !p-0">
           <div>
-            <span className="text-xs font-bold text-gold-accent tracking-widest uppercase">Ongoing Partnership</span>
+            <span className="text-xs font-bold text-gold-accent tracking-widest uppercase">
+              Ongoing Partnership
+            </span>
             <h2 className="text-4xl md:text-5xl font-display font-medium text-paper mt-3 mb-6">
               Accountability that creates lasting autonomy.
             </h2>
             <p className="text-sm text-paper-soft leading-relaxed mb-6">
-              Our ultimate victory as coaches is not just that you achieve a striking physique or resolve distressing metabolic symptoms—it is that you gain a lifelong understanding of your nutrition, your biofeedback, and your capabilities.
+              Our ultimate victory as coaches is not just that you achieve a striking physique or
+              resolve distressing metabolic symptoms—it is that you gain a lifelong understanding of
+              your nutrition, your biofeedback, and your capabilities.
             </p>
             <Button asChild variant="hero">
               <Link to="/contact">
@@ -176,7 +187,9 @@ function ApproachPage() {
               height={1024}
               loading="lazy"
             />
-            <span className="image-caption">Structure creates freedom. Freedom creates consistency.</span>
+            <span className="image-caption">
+              Structure creates freedom. Freedom creates consistency.
+            </span>
             <span className="image-number">WPW — STAGE</span>
           </div>
         </div>

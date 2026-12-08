@@ -80,11 +80,11 @@ function CategoryPage() {
       <section className="page-hero">
         <div className="page-hero-inner">
           <Link
-            to="/services-products"
+            to="/products"
             hash="products"
             className="page-hero-badge inline-flex items-center gap-2"
           >
-            <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" /> Services & Products
+            <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" /> Products
           </Link>
           <h1 className="flex items-center gap-4">{category.name.toUpperCase()}</h1>
           <p className="page-hero-desc">{activeSub?.description || category.description}</p>
