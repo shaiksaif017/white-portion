@@ -191,7 +191,7 @@ function CheckoutPage() {
           contact: order.customer.phone,
         },
         notes: { order_number: order.orderNumber },
-        theme: { color: "#4f6b3a" },
+        theme: { color: "#00251D" },
         handler: async (resp: RazorpaySuccess) => {
           setMessage("Payment received. Confirming your order…");
           const result = await confirmPayment({

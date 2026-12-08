@@ -23,6 +23,7 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as MensCoachingRouteImport } from './routes/mens-coaching'
 import { Route as PcosNutritionRouteImport } from './routes/pcos-nutrition'
 import { Route as PersonalisedDietRouteImport } from './routes/personalised-diet'
+import { Route as ProgramsRouteImport } from './routes/programs'
 import { Route as ServicesRouteImport } from './routes/services'
 import { Route as ServicesProductsRouteImport } from './routes/services-products'
 import { Route as SportsNutritionRouteImport } from './routes/sports-nutrition'
@@ -109,6 +110,11 @@ const PcosNutritionRoute = PcosNutritionRouteImport.update({
 const PersonalisedDietRoute = PersonalisedDietRouteImport.update({
   id: '/personalised-diet',
   path: '/personalised-diet',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProgramsRoute = ProgramsRouteImport.update({
+  id: '/programs',
+  path: '/programs',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ServicesRoute = ServicesRouteImport.update({
@@ -212,6 +218,7 @@ export interface FileRoutesByFullPath {
   '/mens-coaching': typeof MensCoachingRoute
   '/pcos-nutrition': typeof PcosNutritionRoute
   '/personalised-diet': typeof PersonalisedDietRoute
+  '/programs': typeof ProgramsRoute
   '/services': typeof ServicesRoute
   '/services-products': typeof ServicesProductsRoute
   '/sports-nutrition': typeof SportsNutritionRoute
@@ -245,6 +252,7 @@ export interface FileRoutesByTo {
   '/mens-coaching': typeof MensCoachingRoute
   '/pcos-nutrition': typeof PcosNutritionRoute
   '/personalised-diet': typeof PersonalisedDietRoute
+  '/programs': typeof ProgramsRoute
   '/services': typeof ServicesRoute
   '/services-products': typeof ServicesProductsRoute
   '/sports-nutrition': typeof SportsNutritionRoute
@@ -279,6 +287,7 @@ export interface FileRoutesById {
   '/mens-coaching': typeof MensCoachingRoute
   '/pcos-nutrition': typeof PcosNutritionRoute
   '/personalised-diet': typeof PersonalisedDietRoute
+  '/programs': typeof ProgramsRoute
   '/services': typeof ServicesRoute
   '/services-products': typeof ServicesProductsRoute
   '/sports-nutrition': typeof SportsNutritionRoute
@@ -314,6 +323,7 @@ export interface FileRouteTypes {
     | '/mens-coaching'
     | '/pcos-nutrition'
     | '/personalised-diet'
+    | '/programs'
     | '/services'
     | '/services-products'
     | '/sports-nutrition'
@@ -347,6 +357,7 @@ export interface FileRouteTypes {
     | '/mens-coaching'
     | '/pcos-nutrition'
     | '/personalised-diet'
+    | '/programs'
     | '/services'
     | '/services-products'
     | '/sports-nutrition'
@@ -380,6 +391,7 @@ export interface FileRouteTypes {
     | '/mens-coaching'
     | '/pcos-nutrition'
     | '/personalised-diet'
+    | '/programs'
     | '/services'
     | '/services-products'
     | '/sports-nutrition'
@@ -414,6 +426,7 @@ export interface RootRouteChildren {
   MensCoachingRoute: typeof MensCoachingRoute
   PcosNutritionRoute: typeof PcosNutritionRoute
   PersonalisedDietRoute: typeof PersonalisedDietRoute
+  ProgramsRoute: typeof ProgramsRoute
   ServicesRoute: typeof ServicesRoute
   ServicesProductsRoute: typeof ServicesProductsRoute
   SportsNutritionRoute: typeof SportsNutritionRoute
@@ -531,6 +544,13 @@ declare module '@tanstack/react-router' {
       path: '/personalised-diet'
       fullPath: '/personalised-diet'
       preLoaderRoute: typeof PersonalisedDietRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/programs': {
+      id: '/programs'
+      path: '/programs'
+      fullPath: '/programs'
+      preLoaderRoute: typeof ProgramsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/services': {
@@ -670,6 +690,7 @@ const rootRouteChildren: RootRouteChildren = {
   MensCoachingRoute: MensCoachingRoute,
   PcosNutritionRoute: PcosNutritionRoute,
   PersonalisedDietRoute: PersonalisedDietRoute,
+  ProgramsRoute: ProgramsRoute,
   ServicesRoute: ServicesRoute,
   ServicesProductsRoute: ServicesProductsRoute,
   SportsNutritionRoute: SportsNutritionRoute,

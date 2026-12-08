@@ -14,7 +14,7 @@ export function WhatsAppFloat() {
       rel="noopener noreferrer"
       aria-label="Chat with White Portion Wellness on WhatsApp"
       title="Chat with us on WhatsApp"
-      className="group fixed z-50 flex items-center gap-2 rounded-full bg-[#25D366] text-white shadow-lg shadow-black/25 transition-transform duration-200 hover:scale-105 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#25D366]/40"
+      className="group wa-float"
       style={{
         right: "max(1rem, env(safe-area-inset-right))",
         bottom: "max(1rem, env(safe-area-inset-bottom))",

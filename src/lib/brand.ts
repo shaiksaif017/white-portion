@@ -7,6 +7,10 @@ export const brand = {
     "Discover personalised nutrition, bodybuilding preparation, women's wellness, PCOS/PCOD nutrition support, and physique coaching with White Portion Wellness.",
   shareDescription:
     "Discover personalised nutrition, bodybuilding preparation, women's wellness, PCOS/PCOD nutrition support, and physique coaching with White Portion Wellness.",
+  siteUrl: "https://officialwhiteportion.com",
+  address: "13-3-45, Mustaidpura, Puranapul, Hyderabad, Telangana",
+  email: "care@officialwhiteportion.com",
+  instagram: "https://www.instagram.com/officialwhiteportion/",
 } as const;
 
 export const organizationJsonLd = {
@@ -16,7 +20,7 @@ export const organizationJsonLd = {
   legalName: brand.nameUpper,
   description: brand.description,
   slogan: brand.tagline,
-  url: "https://white-portion-pixel-portrait.lovable.app",
+  url: "https://officialwhiteportion.com",
   brand: {
     "@type": "Brand",
     name: brand.name,

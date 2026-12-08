@@ -41,7 +41,7 @@ export function ProductCategoriesGrid({ categories }: { categories: ProductCateg
                     to="/products/$category"
                     params={{ category: cat.slug }}
                     search={{ sub: s.slug }}
-                    className="text-[11px] font-medium text-charcoal bg-secondary/70 hover:bg-primary hover:text-primary-foreground px-3 py-1.5 rounded transition-colors"
+                    className="inline-flex min-h-9 items-center text-[13px] font-semibold text-charcoal bg-secondary/70 hover:bg-primary hover:text-primary-foreground px-3.5 rounded-full transition-colors"
                   >
                     {s.name}
                   </Link>
