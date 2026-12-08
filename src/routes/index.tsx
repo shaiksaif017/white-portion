@@ -5,8 +5,6 @@ import {
   CalendarCheck,
   ClipboardList,
   FileHeart,
-  Flower2,
-  HeartPulse,
   Leaf,
   Mail,
   MapPin,
@@ -14,11 +12,7 @@ import {
   MonitorSmartphone,
   Quote,
   RefreshCcw,
-  Salad,
   ScanLine,
-  Stethoscope,
-  Trophy,
-  UserRound,
   CheckCircle2,
 } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
@@ -73,45 +67,6 @@ const steps = [
     "Your plan, refined",
     "You get a personalised plan, then follow-ups that adjust it as you progress.",
   ],
-];
-
-const conditions = [
-  {
-    to: "/pcos-nutrition",
-    icon: Flower2,
-    title: "PCOS / PCOD",
-    text: "Nutrition support for insulin resistance, cycles and weight.",
-  },
-  {
-    to: "/womens-wellness",
-    icon: HeartPulse,
-    title: "Women's wellness",
-    text: "Thyroid, metabolic and hormonal health, with lifestyle support.",
-  },
-  {
-    to: "/personalised-diet",
-    icon: Salad,
-    title: "Personalised diet",
-    text: "Weight loss or weight gain, planned around your food and routine.",
-  },
-  {
-    to: "/mens-coaching",
-    icon: UserRound,
-    title: "Men's health & muscle",
-    text: "Muscle building, fat loss and body recomposition.",
-  },
-  {
-    to: "/sports-nutrition",
-    icon: Trophy,
-    title: "Sports nutrition",
-    text: "Fuelling for training, performance and recovery.",
-  },
-  {
-    to: "/programs",
-    icon: Stethoscope,
-    title: "All programs",
-    text: "Five programs, online or in-clinic, for 1, 3 or 6 months.",
-  },
 ];
 
 const faqs = [
@@ -309,36 +264,7 @@ function HomePage() {
         </div>
       </section>
 
-      {/* 6 · Conditions we support */}
-      <section className="wp-section is-white">
-        <div className="wp-container">
-          <div className="wp-section-head reveal">
-            <div>
-              <p className="wp-eyebrow">What we help with</p>
-              <h2 className="wp-h2">
-                Support for <em>every goal.</em>
-              </h2>
-            </div>
-            <Link to="/programs" className="text-link">
-              All programs <ArrowUpRight aria-hidden="true" />
-            </Link>
-          </div>
-          <div className="cond-grid reveal">
-            {conditions.map(({ to, icon: Icon, title, text }) => (
-              <Link to={to} className="cond" key={to}>
-                <span className="cond-top">
-                  <Icon aria-hidden="true" />
-                  <ArrowUpRight className="arrow" aria-hidden="true" />
-                </span>
-                <h3>{title}</h3>
-                <p>{text}</p>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 7 · Success stories */}
+      {/* 6 · Success stories */}
       <section className="wp-section is-beige">
         <div className="wp-container">
           <div className="stories-card reveal">
@@ -365,7 +291,7 @@ function HomePage() {
         </div>
       </section>
 
-      {/* 8 · FAQ */}
+      {/* 7 · FAQ */}
       <section className="wp-section is-ivory" id="faq">
         <div className="wp-container">
           <div className="wp-section-head is-center reveal">
@@ -385,7 +311,7 @@ function HomePage() {
         </div>
       </section>
 
-      {/* 9 · Final CTA */}
+      {/* 8 · Final CTA */}
       <section className="wp-section cta-band" id="contact">
         <div className="wp-container cta-grid">
           <div className="reveal is-dark">

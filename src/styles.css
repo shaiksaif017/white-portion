@@ -355,15 +355,6 @@
 .check-list strong { color: var(--wp-obsidian); }
 
 /* conditions we support */
-.cond-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; overflow: hidden; border: 1px solid var(--wp-line); border-radius: var(--wp-radius-card); background: var(--wp-line); }
-.cond { display: flex; flex-direction: column; gap: 10px; min-height: 200px; padding: 28px; background: var(--wp-white); color: inherit; transition: background .35s; }
-.cond:hover { background: var(--wp-ivory); }
-.cond-top { display: flex; align-items: center; justify-content: space-between; }
-.cond-top svg { width: 22px; height: 22px; color: var(--wp-emerald); }
-.cond-top .arrow { color: var(--wp-ink-2); transition: transform .35s var(--wp-ease), color .2s; }
-.cond:hover .cond-top .arrow { transform: translate(3px, -3px); color: var(--wp-obsidian); }
-.cond h3 { margin: 6px 0 0; color: var(--wp-obsidian); font-size: 23px; line-height: 1.2; }
-.cond p { margin: 0; color: var(--wp-ink-2); font-size: 14.5px; line-height: 1.6; }
 
 /* stories */
 .stories-card { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 28px; padding: clamp(28px, 4vw, 48px); border: 1px solid var(--wp-gold-line); border-radius: 24px; background: var(--wp-white); }
