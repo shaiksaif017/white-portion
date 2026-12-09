@@ -60,7 +60,11 @@ export function createSculpture(canvas: HTMLCanvasElement, opts: SculptureOption
     antialias: !opts.lowPower,
     powerPreference: "high-performance",
   });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, opts.lowPower ? 1.25 : 1.75));
+  // Resolution is the main cost: the canvas covers the whole hero. Start modest and
+  // step down further if the device can't hold ~50fps (see adaptQuality).
+  const MIN_RATIO = opts.lowPower ? 0.75 : 1;
+  let ratio = Math.min(window.devicePixelRatio || 1, opts.lowPower ? 1 : 1.5);
+  renderer.setPixelRatio(ratio);
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.1;
   renderer.setClearColor(0x000000, 0);
@@ -87,7 +91,7 @@ export function createSculpture(canvas: HTMLCanvasElement, opts: SculptureOption
   rig.add(spinner);
 
   const curve = new KnotCurve();
-  const SEG = opts.lowPower ? 360 : 640;
+  const SEG = opts.lowPower ? 300 : 480;
   const frames = curve.computeFrenetFrames(SEG, true);
   const pts = curve.getSpacedPoints(SEG);
   const HELIX_R = 0.26;
@@ -154,7 +158,7 @@ export function createSculpture(canvas: HTMLCanvasElement, opts: SculptureOption
   const RIBBON_INDEX_COUNT = SEG * 6;
 
   // Gold rungs (base pairs) between the two backbones.
-  const RUNGS = opts.lowPower ? 70 : 120;
+  const RUNGS = opts.lowPower ? 60 : 100;
   const rungGeo = new THREE.CylinderGeometry(0.018, 0.018, 1, 6, 1);
   const rungs = new THREE.InstancedMesh(rungGeo, goldChrome, RUNGS);
   const rungData: { m: THREE.Matrix4; u: number }[] = [];
@@ -202,7 +206,7 @@ export function createSculpture(canvas: HTMLCanvasElement, opts: SculptureOption
   rig.add(glow);
 
   // ------------------------------------------------------------------- shards
-  const SHARDS = opts.lowPower ? 150 : 280;
+  const SHARDS = opts.lowPower ? 90 : 190;
   const shardGeo = (() => {
     const s = new THREE.Shape();
     s.moveTo(0, 0.5);
@@ -299,7 +303,33 @@ export function createSculpture(canvas: HTMLCanvasElement, opts: SculptureOption
   const tmpT = new THREE.Vector3();
   const zero = new THREE.Matrix4().makeScale(0, 0, 0);
 
+  // Adaptive quality: average the real frame interval; if it stays above ~20ms,
+  // (under ~40fps), drop the resolution a step (never below MIN_RATIO).
+  let lastNow = 0;
+  let frameCount = 0;
+  let acc = 0;
+  let samples = 0;
+  const adaptQuality = () => {
+    const now = performance.now();
+    const dt = lastNow ? now - lastNow : 0;
+    lastNow = now;
+    frameCount++;
+    if (frameCount < 40 || dt <= 0 || dt > 120) return; // skip warm-up and paused gaps
+    acc += dt;
+    samples++;
+    if (samples < 45) return;
+    const avg = acc / samples;
+    acc = 0;
+    samples = 0;
+    if (avg > 24 && ratio > MIN_RATIO) {
+      ratio = Math.max(MIN_RATIO, ratio - 0.25);
+      renderer.setPixelRatio(ratio);
+      renderer.setSize(width, height, false);
+    }
+  };
+
   const frame = (t: number) => {
+    adaptQuality();
     const lt = t % LOOP;
 
     // Build / un-build front along the knot.

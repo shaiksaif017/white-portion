@@ -110,20 +110,29 @@ export function ProgramGlide({ id = "programs" }: { id?: string }) {
     ro.observe(vp);
     ro.observe(set);
 
+    let raf = 0;
+    let prev = performance.now();
+    let onScreen = true;
+    // Run the loop only while the carousel is on screen and the tab is visible.
+    const sync = () => {
+      const run = onScreen && document.visibilityState === "visible";
+      s.current.visible = run;
+      if (run && !raf) {
+        prev = performance.now();
+        raf = requestAnimationFrame(tick);
+      } else if (!run && raf) {
+        cancelAnimationFrame(raf);
+        raf = 0;
+      }
+    };
     const io = new IntersectionObserver(
       (es) => {
-        s.current.visible = es[0]?.isIntersecting ?? true;
+        onScreen = es[0]?.isIntersecting ?? true;
+        sync();
       },
       { threshold: 0.05 },
     );
-    io.observe(vp);
-    const onVis = () => {
-      s.current.visible = document.visibilityState === "visible";
-    };
-    document.addEventListener("visibilitychange", onVis);
-
-    let raf = 0;
-    let prev = performance.now();
+    const onVis = () => sync();
     const tick = (now: number) => {
       const dt = Math.min(0.05, (now - prev) / 1000);
       prev = now;
@@ -163,6 +172,8 @@ export function ProgramGlide({ id = "programs" }: { id?: string }) {
       }
       raf = requestAnimationFrame(tick);
     };
+    io.observe(vp);
+    document.addEventListener("visibilitychange", onVis);
     raf = requestAnimationFrame(tick);
     return () => {
       cancelAnimationFrame(raf);

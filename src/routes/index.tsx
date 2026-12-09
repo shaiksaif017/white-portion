@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import {
   ArrowUpRight,
@@ -116,20 +116,29 @@ export const Route = createFileRoute("/")({
 });
 
 function HomePage() {
-  const [scrollProgress, setScrollProgress] = useState(0);
+  const progressRef = useRef<HTMLDivElement>(null);
   const [submitted, setSubmitted] = useState(false);
 
+  // Scroll progress bar: written straight to the element once per frame, so scrolling
+  // never re-renders the page.
   useEffect(() => {
-    const updateProgress = () => {
+    let queued = 0;
+    const paint = () => {
+      queued = 0;
       const scrollable = document.documentElement.scrollHeight - window.innerHeight;
-      setScrollProgress(scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0);
+      const p = scrollable > 0 ? window.scrollY / scrollable : 0;
+      if (progressRef.current) progressRef.current.style.transform = `scaleX(${p})`;
     };
-    updateProgress();
-    window.addEventListener("scroll", updateProgress, { passive: true });
-    window.addEventListener("resize", updateProgress);
+    const update = () => {
+      if (!queued) queued = requestAnimationFrame(paint);
+    };
+    paint();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
     return () => {
-      window.removeEventListener("scroll", updateProgress);
-      window.removeEventListener("resize", updateProgress);
+      cancelAnimationFrame(queued);
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
     };
   }, []);
 
@@ -150,8 +159,9 @@ function HomePage() {
   return (
     <main>
       <div
+        ref={progressRef}
         className="scroll-progress"
-        style={{ transform: `scaleX(${scrollProgress / 100})` }}
+        style={{ transform: "scaleX(0)" }}
         aria-hidden="true"
       />
       <SiteHeader />
