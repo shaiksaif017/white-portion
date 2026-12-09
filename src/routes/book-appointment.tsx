@@ -42,13 +42,13 @@ export const Route = createFileRoute("/book-appointment")({
       {
         name: "description",
         content:
-          "Book a personalised consultation with White Portion Wellness for nutrition planning, bodybuilding preparation, muscle building, weight management, and wellness support.",
+          "Book a personalised consultation with White Portion Wellness online or at our Hyderabad clinic for weight management, women's wellness, PCOS/PCOD, diabetes, thyroid and body transformation.",
       },
       { property: "og:title", content: `Book a Consultation | ${brand.name}` },
       {
         property: "og:description",
         content:
-          "Book a personalised consultation with White Portion Wellness for nutrition planning, bodybuilding preparation, and wellness support.",
+          "Book a personalised consultation with White Portion Wellness online or at our Hyderabad clinic.",
       },
     ],
   }),
@@ -208,7 +208,7 @@ function BookAppointmentPage() {
         <div className="page-hero-inner">
           <span className="page-hero-badge flex items-center gap-2">
             <Sparkles className="w-3.5 h-3.5 text-gold-accent" />
-            PERSONALISED COACHING STARTS HERE
+            PERSONALISED CARE STARTS HERE
           </span>
           <h1>
             YOUR GOALS
@@ -216,8 +216,8 @@ function BookAppointmentPage() {
             DESERVE <em>a plan.</em>
           </h1>
           <p className="page-hero-desc">
-            Whether you're working towards a stronger physique, better nutritional habits, weight
-            management, or personalised wellness support, let's begin by understanding your goals.
+            Whether you're working towards weight management, better nutrition, managing a health
+            condition, or building strength, let's begin by understanding your goals.
           </p>
           <div className="page-hero-actions">
             <Button onClick={scrollToForm} variant="hero">
@@ -235,7 +235,7 @@ function BookAppointmentPage() {
         <div className="max-w-6xl mx-auto flex flex-wrap items-center justify-around gap-6 text-xs">
           <div className="flex items-center gap-2">
             <CheckCircle2 className="w-4 h-4 text-gold-accent" />
-            <span>1-on-1 Direct Coach Assessment</span>
+            <span>1-on-1 Personal Assessment</span>
           </div>
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-4 h-4 text-gold-accent" />
@@ -422,7 +422,7 @@ function BookAppointmentPage() {
                       Select Your Consultation Focus
                     </h3>
                     <p className="text-xs text-muted-foreground mt-1">
-                      Choose the primary coaching program you wish to discuss with our directorate.
+                      Choose the program you would like to discuss with our team.
                     </p>
                   </div>
 
@@ -551,11 +551,11 @@ function BookAppointmentPage() {
                         In-Person Consultation
                       </h4>
                       <p className="text-xs text-muted-foreground leading-relaxed">
-                        Meet directly with our directorate at our private assessment facility for
-                        caliper body composition analysis and in-depth strategy review.
+                        Meet our team at the Hyderabad clinic for your assessment, body composition
+                        analysis where available, and a full plan review.
                       </p>
                       <div className="pt-2 text-[11px] font-semibold text-olive-deep bg-secondary/80 p-2.5 rounded border border-border">
-                        <strong>Studio Location:</strong> {settings.businessLocation}
+                        <strong>Clinic Location:</strong> {settings.businessLocation}
                       </div>
                     </div>
                   </div>
@@ -581,7 +581,7 @@ function BookAppointmentPage() {
                     </h3>
                     <p className="text-xs text-muted-foreground mt-1">
                       Our booking calendar displays real-time slot availability based on current
-                      coaching schedules.
+                      clinic schedules.
                     </p>
                   </div>
 
@@ -614,8 +614,8 @@ function BookAppointmentPage() {
                       Client Background & Details
                     </h3>
                     <p className="text-xs text-muted-foreground mt-1">
-                      Please supply accurate contact details and goals so our coaches can review
-                      your profile in advance.
+                      Please supply accurate contact details and goals so our team can review your
+                      profile in advance.
                     </p>
                   </div>
 
@@ -685,7 +685,7 @@ function BookAppointmentPage() {
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                     <div>
                       <label className="block text-xs font-bold text-charcoal mb-2">
-                        Primary Fitness Goal *
+                        Primary Health Goal *
                       </label>
                       <select
                         name="fitnessGoal"
@@ -1021,12 +1021,12 @@ function BookAppointmentPage() {
               <p>
                 Your initial consultation is not a high-pressure sales pitch. It is an objective,
                 in-depth strategic assessment designed to understand your physiological history,
-                metabolic rate, lifestyle pressures, and exact physique ambitions.
+                metabolic health, lifestyle pressures, and personal goals.
               </p>
               <p>
-                Whether conducted virtually across time zones or in our private studio, you will
-                walk away with crystalline clarity regarding the nutritional architecture required
-                to unlock your next standard.
+                Whether conducted online or at our Hyderabad clinic, you will walk away with
+                crystalline clarity regarding the nutritional architecture required to unlock your
+                next standard.
               </p>
             </div>
           </div>
@@ -1034,7 +1034,7 @@ function BookAppointmentPage() {
           <div className="intro-image-wrap">
             <img
               src={athleteImage}
-              alt="Disciplined athlete in focused training — White Portion Wellness"
+              alt="Client focused on their health goals — White Portion Wellness"
               width={1440}
               height={1152}
               loading="lazy"

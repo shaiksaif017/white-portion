@@ -126,7 +126,7 @@ export const defaultBookingSettings: BookingSettings = {
   slotDurationMinutes: 30,
   bufferTimeMinutes: 15,
   businessTimezone: "Asia/Kolkata (IST)",
-  businessLocation: "White Portion Wellness Private Coaching Studio, Indiranagar, Bangalore",
+  businessLocation: "White Portion Wellness, 13-3-45, Mustaidpura, Puranapul, Hyderabad, Telangana",
   adminNotificationEmail: "concierge@whiteportionwellness.com",
   blockedDates: [],
   blockedSlots: [],
@@ -134,63 +134,49 @@ export const defaultBookingSettings: BookingSettings = {
 
 export const SERVICES_LIST = [
   {
-    id: "personalised-diet",
-    title: "Personalised Diet & Nutrition Planning",
-    tagline: "Macronutrient periodization & bio-individual strategy",
-    description:
-      "Detailed metabolic evaluation, personalized meal blueprints, and tailored grocery protocols for sustained physique and vitality.",
+    id: "wellness-starter",
+    title: "Wellness Starter",
+    tagline: "Start here",
+    description: "Understand your current health and begin improving your lifestyle.",
   },
   {
-    id: "bodybuilding-prep",
-    title: "Bodybuilding & Contest Preparation",
-    tagline: "Stage conditioning & surgical peak week protocols",
-    description:
-      "Strict 16-24 week staged deficit, carb/water/sodium manipulation, posing critique, and endocrine reverse recovery.",
+    id: "weight-management",
+    title: "Weight Management",
+    tagline: "Lose or gain, sustainably",
+    description: "Healthy, sustainable weight loss or weight gain.",
   },
   {
-    id: "muscle-building",
-    title: "Muscle Building & Body Recomposition",
-    tagline: "Lean hypertrophy, leucine thresholds & strength progression",
-    description:
-      "Caloric periodization engineered to build dense muscle mass while keeping adipose storage strictly minimal.",
+    id: "womens-wellness",
+    title: "Women's Wellness",
+    tagline: "PCOS · Thyroid · Cycle health",
+    description: "Specialised nutrition and lifestyle support for women.",
   },
   {
-    id: "fat-loss",
-    title: "Fat Loss & Weight Management",
-    tagline: "Metabolic rate protection & muscle sparing",
-    description:
-      "A calculated, comfortable deficit with regular diet breaks and structured refeeds to safeguard thyroid and hormonal function.",
+    id: "body-transformation",
+    title: "Body Transformation",
+    tagline: "Muscle · Fat loss · Recomp",
+    description: "Muscle development, fat loss and body recomposition.",
   },
   {
-    id: "womens-nutrition",
-    title: "Women's Nutrition & Wellness",
-    tagline: "Cycle-synced nutrition & hormonal equilibrium",
-    description:
-      "Infradian rhythm nutrition, adrenal cortisol balancing, thyroid recovery, and sustainable feminine body recomposition.",
+    id: "clinical-wellness",
+    title: "Clinical Wellness",
+    tagline: "Diabetes · BP · Thyroid",
+    description: "Structured nutrition and lifestyle support for health conditions.",
   },
   {
-    id: "pcos-pcod",
-    title: "PCOS/PCOD Nutrition Support",
-    tagline: "Insulin sensitivity & root-cause endocrine care",
-    description:
-      "Clinical low-glycemic meal structures, androgen regulation, anti-inflammatory protocols, and ovulatory restoration.",
-  },
-  {
-    id: "sports-nutrition",
-    title: "Sports & Performance Nutrition",
-    tagline: "High power output & accelerated muscular recovery",
-    description:
-      "Intra-workout glycogen fueling, electrolyte optimization, and athletic endurance recovery systems.",
+    id: "not-sure",
+    title: "Not Sure Yet",
+    tagline: "Help me choose",
+    description: "Tell us your goal and we will suggest the right program at your consultation.",
   },
 ] as const;
 
 export const FITNESS_GOALS = [
-  "Fat Loss",
-  "Muscle Building",
-  "Body Recomposition",
-  "Bodybuilding Competition Preparation",
-  "General Fitness",
-  "Nutrition & Wellness",
-  "PCOS/PCOD Nutrition Support",
+  "Weight Loss",
+  "Weight Gain",
+  "Muscle Building & Body Recomposition",
+  "PCOS/PCOD Support",
+  "Diabetes, BP or Thyroid Support",
+  "General Health & Nutrition",
   "Other",
 ] as const;

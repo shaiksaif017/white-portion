@@ -60,7 +60,7 @@ function ProductsPage() {
           </h1>
           <p className="page-hero-desc">
             Carefully selected supplements, practical guides, self-paced courses and healthcare
-            essentials, chosen by our coaching team.
+            essentials, chosen by our nutrition team.
           </p>
         </div>
       </section>
@@ -119,10 +119,10 @@ function ProductsPage() {
             Want personal guidance?
           </p>
           <h2 className="text-4xl md:text-5xl font-display font-medium">
-            Pair products with coaching.
+            Pair products with a program.
           </h2>
           <p className="text-sm text-paper-soft leading-relaxed max-w-xl mx-auto">
-            Our coaches can recommend what fits your goals as part of a one-to-one programme.
+            Our nutritionists can recommend what fits your goals as part of your wellness program.
           </p>
           <div className="pt-4 flex flex-wrap justify-center gap-3">
             <Button asChild variant="hero">

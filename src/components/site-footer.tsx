@@ -59,9 +59,6 @@ export function SiteFooter() {
               <Link to="/approach">Our approach</Link>
             </li>
             <li>
-              <Link to="/stories">Client stories</Link>
-            </li>
-            <li>
               <Link to="/products">Shop</Link>
             </li>
             <li>

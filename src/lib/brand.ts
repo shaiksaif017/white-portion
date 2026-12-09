@@ -2,11 +2,11 @@ export const brand = {
   name: "White Portion Wellness",
   nameUpper: "WHITE PORTION WELLNESS",
   tagline: "Precision Nutrition. Powerful Transformation.",
-  title: "White Portion Wellness | Nutrition, Bodybuilding & Wellness Coaching",
+  title: "White Portion Wellness | Clinical Nutrition & Wellness Programs in Hyderabad",
   description:
-    "Discover personalised nutrition, bodybuilding preparation, women's wellness, PCOS/PCOD nutrition support, and physique coaching with White Portion Wellness.",
+    "Clinical nutrition and wellness programs in Hyderabad and online: weight management, women's wellness, PCOS/PCOD, diabetes, thyroid and body transformation, from ₹499 a month.",
   shareDescription:
-    "Discover personalised nutrition, bodybuilding preparation, women's wellness, PCOS/PCOD nutrition support, and physique coaching with White Portion Wellness.",
+    "Clinical nutrition and wellness programs in Hyderabad and online: weight management, women's wellness, PCOS/PCOD, diabetes, thyroid and body transformation, from ₹499 a month.",
   siteUrl: "https://officialwhiteportion.com",
   address: "13-3-45, Mustaidpura, Puranapul, Hyderabad, Telangana",
   email: "care@officialwhiteportion.com",

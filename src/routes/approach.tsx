@@ -12,7 +12,7 @@ export const Route = createFileRoute("/approach")({
       { title: `The Approach & Methodology | ${brand.name}` },
       {
         name: "description",
-        content: `Discover ${brand.name}'s proprietary 4-stage coaching methodology: Assess, Plan, Monitor, and Refine. Precision nutrition engineered for repeatable progress.`,
+        content: `Discover ${brand.name}'s 4-stage clinical nutrition method: Assess, Plan, Monitor, and Refine. Precision nutrition engineered for repeatable progress.`,
       },
       { property: "og:title", content: `The Approach | ${brand.name}` },
       { property: "og:description", content: brand.description },
@@ -97,7 +97,7 @@ function ApproachPage() {
               </Link>
             </Button>
             <Button asChild variant="heroOutline">
-              <Link to="/programs">View coaching programs</Link>
+              <Link to="/programs">View wellness programs</Link>
             </Button>
           </div>
         </div>
@@ -168,13 +168,13 @@ function ApproachPage() {
               Accountability that creates lasting autonomy.
             </h2>
             <p className="text-sm text-paper-soft leading-relaxed mb-6">
-              Our ultimate victory as coaches is not just that you achieve a striking physique or
-              resolve distressing metabolic symptoms—it is that you gain a lifelong understanding of
-              your nutrition, your biofeedback, and your capabilities.
+              Our real success is not just that you reach your goal weight or resolve distressing
+              metabolic symptoms—it is that you gain a lifelong understanding of your nutrition,
+              your biofeedback, and your capabilities.
             </p>
             <Button asChild variant="hero">
               <Link to="/contact">
-                Apply for coaching <ArrowUpRight className="w-4 h-4 ml-2" />
+                Book a consultation <ArrowUpRight className="w-4 h-4 ml-2" />
               </Link>
             </Button>
           </div>

@@ -309,7 +309,7 @@ function AdminPage() {
             <div className="flex items-center gap-3">
               <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
               <span className="text-[10px] font-bold tracking-widest text-gold-accent uppercase">
-                COACHING DIRECTORS CONSOLE
+                ADMIN CONSOLE
               </span>
             </div>
             <h1 className="text-3xl font-display font-medium text-paper mt-1">
@@ -851,7 +851,7 @@ function AdminPage() {
                   Block Time Slot
                 </h3>
                 <p className="text-xs text-muted-foreground">
-                  Prevent clients from booking specific times (e.g. coach travel, meetings).
+                  Prevent clients from booking specific times (e.g. clinic holidays, meetings).
                 </p>
               </div>
 

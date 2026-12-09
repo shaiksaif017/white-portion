@@ -13,7 +13,7 @@ export const Route = createFileRoute("/contact")({
       { title: `Contact & Consultation Enquiry | ${brand.name}` },
       {
         name: "description",
-        content: `Begin your coaching enquiry with ${brand.name}. Apply for personalised nutrition, bodybuilding preparation, women's wellness, or PCOS nutrition support.`,
+        content: `Contact ${brand.name} in Hyderabad or online for weight management, women's wellness, PCOS/PCOD, diabetes, thyroid and body transformation programs.`,
       },
       { property: "og:title", content: `Contact & Consultation | ${brand.name}` },
       { property: "og:description", content: brand.description },
@@ -29,7 +29,7 @@ function ContactPage() {
     event.preventDefault();
     const formData = new FormData(event.currentTarget);
     const message = [
-      `*New Coaching Enquiry - ${brand.name}*`,
+      `*New Enquiry - ${brand.name}*`,
       `*Name:* ${formData.get("name")}`,
       `*Email:* ${formData.get("email")}`,
       `*Phone:* ${formData.get("phone") || "Not provided"}`,
@@ -50,15 +50,15 @@ function ContactPage() {
         <div className="page-hero-inner">
           <span className="page-hero-badge">06 · Initial Consultation</span>
           <h1>
-            YOUR NEXT PHYSIQUE
+            YOUR BETTER HEALTH
             <br />
             STARTS WITH
             <br />
             <em>a deliberate plan.</em>
           </h1>
           <p className="page-hero-desc">
-            Take the first step toward structured, evidence-based nutrition and physique coaching.
-            Use our real-time interactive calendar to reserve an online or studio consultation.
+            Take the first step toward structured, evidence-based nutrition. Book an online or
+            in-clinic consultation, or send us your details below.
           </p>
           <div className="pt-2">
             <Button asChild variant="hero">
@@ -84,9 +84,8 @@ function ContactPage() {
                 <em>Considered review.</em>
               </h2>
               <p>
-                Every enquiry is personally reviewed by our coaching directors. We carefully
-                evaluate your current baseline, goals, and schedule to ensure our coaching
-                philosophy matches your commitment level.
+                Every enquiry is personally reviewed by our team. We look at your current health,
+                goals and schedule so we can suggest the program that fits you best.
               </p>
             </div>
 
@@ -199,21 +198,21 @@ function ContactPage() {
                     htmlFor="experience"
                     className="block text-xs font-bold uppercase tracking-wider text-paper-soft mb-2"
                   >
-                    Training Experience *
+                    Activity Level *
                   </label>
                   <select
                     id="experience"
                     name="experience"
-                    defaultValue="Intermediate (2-5 years)"
+                    defaultValue="Lightly active"
                     required
                     className="w-full bg-olive-deep border border-rule-light rounded p-3 text-xs text-paper focus:border-gold-accent focus:outline-none"
                   >
-                    <option value="Beginner (< 1 year)">Beginner (&lt; 1 year)</option>
-                    <option value="Intermediate (1-3 years)">Intermediate (1-3 years)</option>
-                    <option value="Advanced (3-6 years)">Advanced (3-6 years)</option>
-                    <option value="Competitive Physique Athlete">
-                      Competitive Physique Athlete
+                    <option value="Mostly sitting">Mostly sitting</option>
+                    <option value="Lightly active">Lightly active</option>
+                    <option value="Active (exercise 3+ days a week)">
+                      Active (exercise 3+ days a week)
                     </option>
+                    <option value="Very active / athlete">Very active / athlete</option>
                   </select>
                 </div>
               </div>
@@ -223,7 +222,7 @@ function ContactPage() {
                   htmlFor="focus"
                   className="block text-xs font-bold uppercase tracking-wider text-paper-soft mb-2"
                 >
-                  Primary Coaching Focus *
+                  Program of Interest *
                 </label>
                 <select
                   id="focus"
@@ -233,19 +232,18 @@ function ContactPage() {
                   className="w-full bg-olive-deep border border-rule-light rounded p-3 text-xs text-paper focus:border-gold-accent focus:outline-none"
                 >
                   <option value="" disabled>
-                    Select an area of focus
+                    Select a program
                   </option>
-                  <option value="Personalised Diet Planning">Personalised Diet Planning</option>
-                  <option value="Men's Coaching & Hypertrophy">Men's Coaching & Hypertrophy</option>
-                  <option value="Women's Wellness & Hormones">Women's Wellness & Hormones</option>
-                  <option value="PCOS / PCOD Clinical Nutrition">
-                    PCOS / PCOD Clinical Nutrition
+                  <option value="Wellness Starter">Wellness Starter</option>
+                  <option value="Weight Management">Weight Management</option>
+                  <option value="Women's Wellness">
+                    Women's Wellness (PCOS, thyroid, cycle health)
                   </option>
-                  <option value="Bodybuilding & Contest Preparation">
-                    Bodybuilding & Contest Preparation
+                  <option value="Body Transformation">Body Transformation</option>
+                  <option value="Clinical Wellness">
+                    Clinical Wellness (diabetes, BP, thyroid)
                   </option>
-                  <option value="Fat Loss & Advanced Cutting">Fat Loss & Advanced Cutting</option>
-                  <option value="Sports Performance Nutrition">Sports Performance Nutrition</option>
+                  <option value="Not sure yet">Not sure yet, help me choose</option>
                 </select>
               </div>
 
@@ -261,7 +259,7 @@ function ContactPage() {
                   name="goals"
                   rows={4}
                   required
-                  placeholder="Share your goals, current training frequency, previous diets, or specific symptoms..."
+                  placeholder="Share your goals, health conditions, medicines, previous diets or specific symptoms..."
                   className="w-full bg-paper/5 border border-rule-light rounded p-3 text-xs text-paper placeholder:text-paper-faint focus:border-gold-accent focus:outline-none resize-y"
                 />
               </div>
@@ -271,19 +269,19 @@ function ContactPage() {
                 variant="hero"
                 className="w-full !min-h-[50px] !text-xs font-bold tracking-wider"
               >
-                Send Application via WhatsApp <ArrowUpRight className="w-4 h-4 ml-2" />
+                Send Enquiry via WhatsApp <ArrowUpRight className="w-4 h-4 ml-2" />
               </Button>
 
               {submitted && (
                 <div className="p-4 bg-primary/20 border border-primary text-gold-accent rounded text-xs leading-relaxed">
-                  ✓ Your application has been compiled! A direct WhatsApp conversation has opened.
-                  Review your summary and tap send to connect immediately.
+                  ✓ Your enquiry is ready! A direct WhatsApp conversation has opened. Review your
+                  summary and tap send to connect immediately.
                 </div>
               )}
 
               <p className="text-[10px] text-paper-faint text-center">
                 Your details are strictly confidential and will never be shared. By submitting, you
-                agree to receive direct coaching communications from {brand.name}.
+                agree to be contacted by {brand.name}.
               </p>
             </form>
           </div>

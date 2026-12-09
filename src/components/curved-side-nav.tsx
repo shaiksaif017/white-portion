@@ -13,7 +13,6 @@ import {
   Leaf,
   MapPin,
   MessageCircle,
-  MessageSquareQuote,
   PanelLeftClose,
   PanelLeftOpen,
   ShoppingBag,
@@ -222,7 +221,6 @@ export function CurvedSideNav({ mobileOpen, onMobileClose }: Props) {
             {item("/products", "Products", ShoppingBag)}
 
             {item("/approach", "The Approach", Compass)}
-            {item("/stories", "Client Stories", MessageSquareQuote)}
             {item("/contact", "Visit the Clinic", MapPin)}
           </div>
 

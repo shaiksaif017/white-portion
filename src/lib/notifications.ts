@@ -59,7 +59,7 @@ Dear ${a.full_name},
 
 Thank you for choosing ${brand.name}.
 
-We have received your appointment request. It is currently PENDING REVIEW by our coaching team. We will review your goals and confirm within 24 business hours.
+We have received your appointment request. It is currently PENDING REVIEW by our team. We will review your goals and confirm within 24 business hours.
 
 --- REQUEST DETAILS ---
 Booking Reference: ${a.booking_reference}
@@ -247,7 +247,7 @@ Booking Reference: ${a.booking_reference}
 If this was unexpected, or you would like to book a new time, visit our website or message us on WhatsApp: ${whatsappLink(settings)}
 
 Warm regards,
-${brand.name} Coaching Team
+${brand.name} Team
 `.trim(),
   };
 }

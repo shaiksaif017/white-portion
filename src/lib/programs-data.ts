@@ -39,7 +39,7 @@ export const PROGRAMS: Program[] = [
       "Lifestyle guidance",
       "Follow-up consultation",
     ],
-    prices: same({ 1: 1499, 3: 3999, 6: 6999 }),
+    prices: same({ 1: 499, 3: 1299, 6: 2399 }),
   },
   {
     slug: "weight-management",
@@ -55,7 +55,7 @@ export const PROGRAMS: Program[] = [
       "Nutritionist guidance",
       "Monthly reassessment",
     ],
-    prices: same({ 1: 2499, 3: 6499, 6: 11999 }),
+    prices: same({ 1: 799, 3: 2099, 6: 3899 }),
   },
   {
     slug: "womens-wellness",
@@ -71,7 +71,7 @@ export const PROGRAMS: Program[] = [
       "Personalised nutrition plan",
       "Regular progress tracking",
     ],
-    prices: same({ 1: 2999, 3: 7999, 6: 14999 }),
+    prices: same({ 1: 999, 3: 2699, 6: 4999 }),
   },
   {
     slug: "body-transformation",
@@ -87,7 +87,7 @@ export const PROGRAMS: Program[] = [
       "Supplementation guidance where appropriate",
       "Progress and performance tracking",
     ],
-    prices: same({ 1: 3499, 3: 8999, 6: 16999 }),
+    prices: same({ 1: 1199, 3: 3199, 6: 5999 }),
   },
   {
     slug: "clinical-wellness",
@@ -105,7 +105,7 @@ export const PROGRAMS: Program[] = [
       "Follow-up consultations",
       "Clinician coordination where required",
     ],
-    prices: same({ 1: 3999, 3: 10999, 6: 19999 }),
+    prices: same({ 1: 1499, 3: 3999, 6: 7499 }),
   },
 ];
 

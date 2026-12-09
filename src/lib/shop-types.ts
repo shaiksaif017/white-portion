@@ -198,7 +198,7 @@ export const DEFAULT_CATEGORIES: {
     name: "E-books & Guides",
     kind: "ebook",
     description:
-      "Practical, downloadable guides written by our coaching team. Instant access after payment.",
+      "Practical, downloadable guides written by our nutrition team. Instant access after payment.",
     children: [
       {
         slug: "fitness-guides",
@@ -237,7 +237,7 @@ export const DEFAULT_CATEGORIES: {
     name: "Online Courses",
     kind: "course",
     description:
-      "Self-paced video courses from our coaches. Lifetime access to purchased courses from your account.",
+      "Self-paced video courses from our team. Lifetime access to purchased courses from your account.",
     children: [
       {
         slug: "fitness-courses",
